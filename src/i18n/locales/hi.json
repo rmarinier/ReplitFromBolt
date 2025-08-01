@@ -1,0 +1,556 @@
+{
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "retry": "पुनः प्रयास करें",
+    "close": "बंद करें",
+    "open": "खोलें",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "back": "वापस",
+    "next": "अगला",
+    "previous": "पिछला",
+    "home": "होम",
+    "contact": "संपर्क",
+    "demo": "डेमो",
+    "learnMore": "और जानें",
+    "getStarted": "शुरू करें",
+    "requestDemo": "डेमो का अनुरोध करें",
+    "contactUs": "हमसे संपर्क करें"
+  },
+  "navigation": {
+    "home": "होम",
+    "products": "उत्पाद",
+    "liveIntelligence": "Live Intelligence",
+    "evolutionPlatform": "Evolution Platform",
+    "menu": "मेनू",
+    "openMenu": "मेनू खोलें",
+    "closeMenu": "मेनू बंद करें",
+    "explore": "हमारे समाधान देखें",
+    "keywords": "कीवर्ड",
+    "advancedSearch": "उन्नत खोज",
+    "conversation": "बातचीत",
+    "settings": "सेटिंग्स"
+  },
+  "homepage": {
+    "skipToContent": "मुख्य सामग्री पर जाएं",
+    "title": "ORBIS Demo",
+    "subtitle": "कृत्रिम बुद्धिमत्ता प्रदर्शनकर्ता",
+    "heroTitle": "भविष्य की खोज करें",
+    "heroTitleHighlight": "जेनेरेटिव AI का",
+    "heroDescription": "हमारे कृत्रिम बुद्धिमत्ता समाधानों का अन्वेषण करें और जानें कि भविष्य की साइट नेवीगेशन Live Intelligence द्वारा संचालित कैसे है।",
+    "footerCopyright": "© 2025 - जेनेरेटिव कृत्रिम बुद्धिमत्ता प्रदर्शन",
+    "exploreSolutionsTitle": "हमारे समाधान देखें",
+    "exploreSolutionsDescription": "अपने व्यवसाय को बदलने के लिए Orange Business समाधानों की हमारी पूरी श्रृंखला की खोज करें",
+    "learnMore": "और जानें",
+    "orbisBusiness": "ORBIS BUSINESS"
+  },
+  "offersList": {
+    "selectOffer": "अधिक जानने के लिए एक प्रस्ताव चुनें",
+    "noMatches": "कोई भी प्रस्ताव सभी मानदंडों से मेल नहीं खाता",
+    "tryRemovingKeywords": "अपनी खोज को व्यापक बनाने के लिए कुछ कीवर्ड हटाने का प्रयास करें",
+    "learnMore": "और जानें",
+    "contactExpert": "विशेषज्ञ से संपर्क करें",
+    "highMatch": "उच्च मिलान ({{score}} अंक)",
+    "discussOfferPrompt": "मैं {{productTitle}} के बारे में चर्चा करना चाहूंगा। क्या आप मुझे इस समाधान के बारे में अधिक जानकारी दे सकते हैं और यह मेरी आवश्यकताओं को कैसे पूरा कर सकता है?"
+  },
+  "liveIntelligence": {
+    "title": "Live Intelligence",
+    "subtitle": "जेनेरेटिव AI के साथ आपकी टीम की परिचालन दक्षता का अनुकूलन",
+    "pricingResponse": "सही सेवा स्तर की सिफारिश करने और आपको उचित मूल्य निर्धारण प्रदान करने के लिए, मैं आपको Orange Business विशेषज्ञ से जोड़ सकता हूं। क्या आप चाहेंगे कि मैं इसका प्रबंध करूं?",
+    "heroDescription": "जेनेरेटिव AI के साथ आपकी टीम की परिचालन दक्षता का अनुकूलन",
+    "contactDemo": "डेमो के लिए हमसे संपर्क करें!",
+    "presentationTitle": "जेनेरेटिव AI के साथ अपनी कार्य दिनचर्या को सरल बनाएं",
+    "presentationDescription": "व्यक्तिगत सामग्री उत्पन्न करें, अपने प्रश्नों के व्यक्तिगत और संदर्भित उत्तर प्राप्त करें, अपने डेटाबेस से मुख्य जानकारी तक तुरंत पहुंच प्राप्त करें, और दक्षता में सुधार के लिए दोहराए जाने वाले कार्यों को स्वचालित करें।",
+    "videoPresentation": "प्रस्तुति वीडियो",
+    "videoSubtitle": "Live Intelligence क्रिया में",
+    "offerTitle": "Live Intelligence आपकी व्यावसायिक चुनौतियों का समाधान करने के लिए डिज़ाइन किया गया है",
+    "connectExperts": "हमारे विशेषज्ञों से जुड़ें",
+    "flexibleSolution": {
+      "title": "एक लचीला मल्टी-LLM समाधान",
+      "description": "एक तैयार SaaS एप्लिकेशन, स्केलेबल और आपकी जेनेरेटिव AI आवश्यकताओं के अनुकूल।",
+      "features": {
+        "multiLLM": "मल्टी-LLM समाधान",
+        "preConfiguredActions": "पूर्व-कॉन्फ़िगर की गई क्रियाओं की लाइब्रेरी",
+        "documentDatabases": "दस्तावेज़ डेटाबेस",
+        "userAccessManagement": "स्वायत्त उपयोगकर्ता पहुंच प्रबंधन",
+        "conversationHistory": "बातचीत का इतिहास",
+        "userDocumentation": "पूर्ण उपयोगकर्ता दस्तावेज़ीकरण",
+        "secureHosting": "यूरोपीय अवसंरचनाओं पर सुरक्षित होस्टिंग",
+        "webInterface": "सहज वेब इंटरफ़ेस"
+      }
+    },
+    "sovereignSolution": {
+      "title": "एक संप्रभु समाधान",
+      "description": "संवेदनशील डेटा की सुरक्षा और संप्रभुता सुनिश्चित करने के लिए डिज़ाइन किया गया एक तैयार SaaS एप्लिकेशन।",
+      "features": {
+        "webInterface": "सरल और सहज वेब इंटरफ़ेस",
+        "alfredLLM": "Alfred LLM (Large Language model) Llama 3 पर आधारित",
+        "ragEngine": "एकीकृत RAG (Retrieval Augmented Generation) इंजन",
+        "sharedDatabases": "साझा और/या व्यक्तिगत दस्तावेज़ डेटाबेस",
+        "conversationHistory": "बातचीत का इतिहास",
+        "automatedForms": "स्वचालित प्रसंस्करण फॉर्म",
+        "dashboards": "आपके दस्तावेज़ डेटाबेस के निरंतर अनुकूलन के लिए डैशबोर्ड",
+        "enterpriseCustomization": "उद्यम अनुकूलन और व्यक्तिगत पूर्व-तैयारी",
+        "userAccessManagement": "स्वायत्त उपयोगकर्ता पहुंच प्रबंधन",
+        "userDocumentation": "पूर्ण उपयोगकर्ता दस्तावेज़ीकरण",
+        "secureHosting": "फ्रांस में Cloud Avenue पर होस्टिंग, Orange Business द्वारा सुरक्षित और संचालित"
+      }
+    },
+    "additionalServicesTitle": "हमारी अतिरिक्त सेवाओं की खोज करें",
+    "additionalServicesDescription": "तैनाती के दौरान या बाद में उपलब्ध विभिन्न अतिरिक्त सेवाओं के साथ अपने समाधान को समृद्ध और व्यक्तिगत बनाएं।",
+    "additionalServices": {
+      "uiCustomization": {
+        "title": "उपयोगकर्ता इंटरफ़ेस अनुकूलन",
+        "description": "अपनी कंपनी के रंगों और लोगो के साथ उपयोगकर्ता इंटरफ़ेस को अनुकूलित करें"
+      },
+      "apiAccess": {
+        "title": "API पहुंच",
+        "description": "API पहुंच के साथ Live Intelligence को अपने मौजूदा सिस्टम में आसानी से एकीकृत करें"
+      },
+      "training": {
+        "title": "प्रशिक्षण और परिवर्तन प्रबंधन",
+        "description": "अपनी व्यावसायिक प्रक्रियाओं में जेनेरेटिव AI के सफल एकीकरण को सुनिश्चित करने के लिए एक व्यापक प्रशिक्षण और सहायता कार्यक्रम का लाभ उठाएं।"
+      },
+      "businessApps": {
+        "title": "व्यावसायिक एप्लिकेशन विकास और सूचना प्रणाली एकीकरण",
+        "description": "जेनेरेटिव AI की पूरी क्षमता का उपयोग करते हुए, अपनी सूचना प्रणालियों में पूरी तरह से एकीकृत कस्टम व्यावसायिक एप्लिकेशन के साथ अपने संचालन को अनुकूलित करें"
+      }
+    },
+    "benefitsTitle": "Live Intelligence के लाभ",
+    "benefits": {
+      "performance": {
+        "title": "प्रदर्शन और सरलता",
+        "description": "अपनी पसंद के किसी भी भाषा मॉडल (LLM) के साथ एक सहज उपयोगकर्ता इंटरफ़ेस का आनंद लें।"
+      },
+      "security": {
+        "title": "सुरक्षा और डेटा संप्रभुता",
+        "description": "फ्रांस में स्थित Cloud Avenue अवसंरचना के साथ अपने डेटा की सुरक्षा और संप्रभुता सुनिश्चित करें।"
+      },
+      "ethics": {
+        "title": "नैतिकता और न्यूनतम पर्यावरणीय पदचिह्न",
+        "description": "Live Intelligence अपने पर्यावरणीय प्रभाव को कम करने के लिए डिज़ाइन किया गया है और Orange के नैतिक और जिम्मेदार AI चार्टर का सम्मान करता है।"
+      },
+      "support": {
+        "title": "एंड-टू-एंड सहायता",
+        "description": "आपकी परियोजना की सफलता की गारंटी के लिए Orange Business विशेषज्ञ टीमों द्वारा प्रशिक्षण और सहायता।"
+      },
+      "serenity": {
+        "title": "शांति",
+        "description": "सुरक्षित अवसंरचना और 24/7 सहायता के साथ Orange की प्रतिबद्धता और सेवा गुणवत्ता का लाभ उठाएं।"
+      }
+    },
+    "ctaTitle": "अपनी परिचालन दक्षता को बदलने के लिए तैयार हैं?",
+    "ctaDescription": "जानें कि Live Intelligence जेनेरेटिव AI के साथ आपके काम करने के तरीके में कैसे क्रांति ला सकता है।",
+    "ctaButton": "प्रदर्शन का अनुरोध करें"
+  },
+  "evolutionPlatform": {
+    "title": "Evolution Platform कैटलॉग",
+    "subtitle": "कनेक्टिविटी, साइबर सिक्योरिटी और क्लाउड सेवाओं के एक प्लेटफॉर्म को डिज़ाइन, तैनात और आसानी से प्रबंधित करें जो आपके व्यवसाय की बदलती आवश्यकताओं के अनुकूल हो",
+    "heroDescription": "कनेक्टिविटी, साइबर सिक्योरिटी और क्लाउड सेवाओं के एक प्लेटफॉर्म को डिज़ाइन, तैनात और आसानी से प्रबंधित करें जो आपके व्यवसाय की बदलती आवश्यकताओं के अनुकूल हो",
+    "contactUs": "हमसे संपर्क करें",
+    "presentationTitle": "अपने नेटवर्क को मुक्त करें, भविष्य को आकार दें",
+    "presentationDescription": "Evolution Platform हमारे भागीदारों की विशेषज्ञता को Orange Business नेटवर्क की शक्ति के साथ जोड़ता है ताकि आपको एक नई पीढ़ी के उच्च-प्रदर्शन और सुरक्षित प्लेटफॉर्म का नया मॉडल प्रदान किया जा सके।",
+    "presentationDetails": "Evolution Platform के साथ, आप एक सरलीकृत प्रबंधन सेवा का लाभ उठाते हैं जो आपको अपने व्यवसाय की आवश्यकताओं के अनुसार मांग पर कनेक्टिविटी, साइबर सिक्योरिटी और क्लाउड सेवाओं को रचना, तैनात और समायोजित करने की अनुमति देती है।",
+    "videoPresentation": "प्रस्तुति वीडियो",
+    "videoSubtitle": "आपके नेटवर्क अवसंरचनाओं का भविष्य आज उपलब्ध है",
+    "catalogTitle": "सेवाओं की एक असीमित और गतिशील श्रृंखला",
+    "catalogDescription": "मॉड्यूल के साथ जो व्यक्तिगत रूप से या हमारे पूर्वनिर्धारित और मानकीकृत सेवा पैकेज के साथ असेंबल किए जा सकते हैं, आप अपनी रचनात्मकता को मुक्त कर सकते हैं और अपनी आवश्यकताओं के अनुसार अपनी IT और नेटवर्क घटक श्रृंखला को आसानी से आकार दे सकते हैं।",
+    "connectExperts": "हमारे विशेषज्ञों से जुड़ें",
+    "onDemandCloudConnect": {
+      "title": "On demand Cloud Connect",
+      "description": "On demand Cloud Connect के साथ, आप दुनिया भर में प्रमुख क्लाउड प्रदाताओं तक अपनी पहुंच को वास्तविक समय में और स्वायत्त रूप से बना और संशोधित कर सकते हैं।",
+      "features": {
+        "nativeAccess": "क्लाउड लीडर्स तक मूल और उच्च उपलब्धता पहुंच का लाभ उठाएं",
+        "dedicatedConnectors": "Orange Business नेटवर्क के सर्वोत्तम से जुड़े समर्पित क्लाउड कनेक्टर्स तक पहुंच",
+        "independentConfiguration": "अपने कनेक्शन को स्वतंत्र रूप से उत्पादित और कॉन्फ़िगर करें"
+      }
+    },
+    "reinventTitle": "अपने नेटवर्क अवसंरचना उपभोग को फिर से आविष्कार करें",
+    "reinventDescription": "Evolution Platform के साथ, नेटवर्क अवसंरचना के लिए एक नए दृष्टिकोण का आनंद लें, जहां प्रदर्शन, सुरक्षा और लचीलापन आपके डिजिटल अनुभव को बदलने के लिए एकीकृत हैं।",
+    "keyFeatures": {
+      "cloudExperience": {
+        "title": "क्लाउड-प्रेरित ग्राहक अनुभव",
+        "description": "एक अवसंरचना प्राप्त करें जो क्लाउड के समान लचीलेपन और स्केलेबिलिटी का स्तर प्रदान करती है, मांग पर तैनात और समायोजित होने के लिए डिज़ाइन किए गए समाधानों के साथ।"
+      },
+      "systemManagement": {
+        "title": "आपके IT सिस्टम का इष्टतम प्रबंधन",
+        "description": "संभावित समस्याओं की पहचान और समाधान को अनुकूलित करने के लिए अपने IT की पूर्ण दृश्यता और ठोस डेटा का लाभ उठाएं।"
+      },
+      "adaptedSupport": {
+        "title": "आपकी IT आवश्यकताओं के अनुकूल सहायता",
+        "description": "स्वायत्त प्रबंधन से लेकर पूर्ण Orange Business सहायता तक, आपकी आवश्यक सहायता चुनकर अपने परिवर्तन की सफलता की गारंटी दें।"
+      }
+    },
+    "adaptivePlatformTitle": "केंद्रीकृत प्रबंधन के साथ एक अनुकूली प्लेटफॉर्म",
+    "adaptivePlatformDescription": "Evolution Platform कंसोल या API के माध्यम से अपने स्वयं के इंटरफ़ेस का उपयोग करके, मांग पर और स्वायत्त रूप से अपनी कनेक्टिविटी, साइबर सिक्योरिटी और क्लाउड सेवाओं को रचना, तैनात और समायोजित करें।",
+    "managementConsole": "प्रबंधन कंसोल",
+    "managementSubtitle": "आपकी सभी सेवाओं के लिए केंद्रीकृत इंटरफ़ेस",
+    "benefitsTitle": "Evolution Platform के लाभ",
+    "benefits": {
+      "costControl": {
+        "title": "आपकी लागतों का पूर्ण नियंत्रण",
+        "description": "अपने उपभोग के वास्तविक समय अनुमान और दैनिक आनुपातिक भुगतान के साथ अपनी लागतों पर नियंत्रण रखें।"
+      },
+      "easyIntegration": {
+        "title": "आसान एकीकरण",
+        "description": "Evolution Platform की अन्य सिस्टम और एप्लिकेशन के साथ आसानी से एकीकृत होने की क्षमता के लिए धन्यवाद, पूर्ण और सुसंगत समाधान तैनात करें।"
+      },
+      "enhancedSecurity": {
+        "title": "बढ़ी हुई सुरक्षा",
+        "description": "Evolution Platform की उन्नत मूल सुरक्षा सुविधाओं के साथ अपने संवेदनशील डेटा की सुरक्षा करें, जो आपके सिस्टम की गोपनीयता, अखंडता और उपलब्धता की गारंटी देती हैं।"
+      },
+      "sustainableInfrastructure": {
+        "title": "टिकाऊ और लचीली अवसंरचना",
+        "description": "आपके व्यवसाय और बाजार के विकास के अनुसार तैनात और समायोजित होने के लिए डिज़ाइन की गई सेवाओं के साथ एक टिकाऊ, आधुनिक और प्रतिस्पर्धी अवसंरचना का लाभ उठाएं।"
+      }
+    },
+    "whyOrangeTitle": "Orange Business क्यों चुनें?",
+    "whyOrange": {
+      "oneStopShop": {
+        "title": "Orange Business: आपकी वन-स्टॉप शॉप",
+        "description": "Orange Business नेटवर्क पर हमारे भागीदारों की सेवाओं के मूल एकीकरण के लिए धन्यवाद, हम सभी तैनात समाधानों पर हस्तक्षेप करने में सक्षम हैं।"
+      },
+      "globalNetwork": {
+        "title": "एक उच्च गुणवत्ता वाला वैश्विक नेटवर्क",
+        "description": "हमारे उच्च केशिका नेटवर्क के साथ उच्च प्रदर्शन, उच्च गति और अंतर्राष्ट्रीय कवरेज समाधानों का लाभ उठाएं।"
+      },
+      "analysts": {
+        "title": "विश्लेषक सहमत हैं...",
+        "description": "लगातार 23वें वर्ष के लिए, Orange Business ग्लोबल WAN सेवाओं 2024 के लिए Gartner के Magic Quadrant में लीडर्स के बीच अपनी स्थिति बनाए रखना जारी रखता है।"
+      }
+    },
+    "partnersTitle": "हमारे भागीदार",
+    "ctaTitle": "अपने नेटवर्क अवसंरचना को बदलने के लिए तैयार हैं?",
+    "ctaDescription": "जानें कि Evolution Platform लचीलेपन, सुरक्षा और प्रदर्शन के साथ नेटवर्क अवसंरचना के लिए आपके दृष्टिकोण में कैसे क्रांति ला सकता है।",
+    "ctaButton": "प्रदर्शन का अनुरोध करें"
+  },
+  "salesConsole": {
+    "title": "बिक्री और ग्राहक सेवा कंसोल",
+    "description": "बिक्री एजेंटों और ग्राहक सेवा सलाहकारों के लिए डैशबोर्ड तक पहुंच।",
+    "openButton": "कंसोल खोलें",
+    "ctaButton": "प्रदर्शन का अनुरोध करें"
+  },
+  "console": {
+    "title": "बिक्री और ग्राहक सेवा कंसोल",
+    "subtitle": "बिक्री प्रबंधन और ग्राहक सहायता के लिए डैशबोर्ड",
+    "refresh": "रीफ्रेश करें",
+    "tabs": {
+      "customerService": "ग्राहक सेवा डैशबोर्ड",
+      "sales": "बिक्री एजेंट डैशबोर्ड"
+    },
+    "errors": {
+      "loadingChatStats": "चैट आंकड़े लोड करने में त्रुटि",
+      "loadingLeads": "लीड प्रोफाइल लोड करने में त्रुटि",
+      "loadingStats": "आंकड़े लोड करने में त्रुटि",
+      "markingContacted": "संपर्क स्थिति अपडेट करने में त्रुटि"
+    },
+    "customerService": {
+      "totalUsers": "कुल उपयोगकर्ता",
+      "totalLeads": "कुल लीड्स",
+      "hotLeads": "हॉट लीड्स",
+      "conversionRate": "संपर्क दर",
+      "chatStats": "AI बातचीत आंकड़े",
+      "overview": "अवलोकन",
+      "totalMessages": "कुल संदेश",
+      "uniqueUsers": "अद्वितीय उपयोगकर्ता",
+      "avgMessagesPerUser": "औसत संदेश/उपयोगकर्ता",
+      "activity": "हाल की गतिविधि",
+      "last7Days": "पिछले 7 दिन",
+      "last30Days": "पिछले 30 दिन",
+      "byLanguage": "भाषा के अनुसार",
+      "noData": "कोई डेटा उपलब्ध नहीं",
+      "quickActions": "त्वरित क्रियाएं",
+      "viewChatHistory": "चैट इतिहास देखें"
+    },
+    "sales": {
+      "calculationMethod": "लीड स्कोरिंग गणना विधि",
+      "leadScoreExplanation": "लीड स्कोर (0-100) निम्नलिखित मानदंडों के आधार पर गणना की जाती है",
+      "criteria1": "AI इंटरैक्शन: +20 अंक प्रति बातचीत",
+      "criteria2": "उत्पाद पृष्ठ विज़िट: +15 अंक प्रति पृष्ठ",
+      "criteria3": "कार्ट में जोड़ना: +25 अंक प्रति उत्पाद",
+      "criteria4": "संपर्क जानकारी प्रदान की गई: +30 अंक",
+      "criteria5": "कंपनी का आकार (>100 कर्मचारी): +10 अंक",
+      "scoreInterpretation": "व्याख्या",
+      "hotLead": "80-100: बहुत हॉट लीड (अधिकतम प्राथमिकता)",
+      "warmLead": "60-79: हॉट लीड (उच्च प्राथमिकता)",
+      "lukewarmLead": "40-59: वार्म लीड (मध्यम प्राथमिकता)",
+      "coldLead": "0-39: कोल्ड लीड (कम प्राथमिकता)",
+      "leadsTitle": "लीड प्रोफाइल",
+      "score": "स्कोर",
+      "company": "कंपनी",
+      "contact": "संपर्क",
+      "status": "स्थिति",
+      "lastContact": "अंतिम संपर्क",
+      "actions": "क्रियाएं",
+      "unknownCompany": "अज्ञात कंपनी",
+      "preferredMethod": "पसंदीदा",
+      "salesReady": "बिक्री तैयार",
+      "by": "द्वारा",
+      "neverContacted": "कभी संपर्क नहीं किया",
+      "markContacted": "संपर्क किया गया चिह्नित करें",
+      "alreadyProcessed": "पहले से संसाधित",
+      "noLeads": "कोई लीड उपलब्ध नहीं",
+      "enterAgentName": "अपना एजेंट नाम दर्ज करें:",
+      "contactedSuccess": "लीड को सफलतापूर्वक संपर्क किया गया चिह्नित किया गया",
+      "contactStatus": {
+        "pending": "लंबित",
+        "contacted": "संपर्क किया गया",
+        "qualified": "योग्य",
+        "closed": "बंद",
+        "not_interested": "रुचि नहीं"
+      }
+    }
+  },
+  "aiAgent": {
+    "title": "ORBIS एजेंट",
+    "status": {
+      "online": "ऑनलाइन",
+      "configRequired": "कॉन्फ़िगरेशन आवश्यक"
+    },
+    "welcomeMessage": "नमस्ते 👋 मैं आपको Orange Business की Live Intelligence समाधान की खोज करने में मदद कर सकता हूं। क्या आपके पास एक मिनट है?",
+    "thinking": "मैं सोच रहा हूं...",
+    "placeholder": "अपना संदेश टाइप करें...",
+    "send": "संदेश भेजें",
+    "close": "चैट बंद करें",
+    "open": "AI के साथ चैट खोलें",
+    "tooltip": "AI के साथ चैट करने के लिए क्लिक करें",
+    "clearConversation": "बातचीत रीसेट करें",
+    "configWarning": {
+      "title": "कॉन्फ़िगरेशन आवश्यक",
+      "message": "AI को सक्षम करने के लिए .env फ़ाइल में अपनी Gemini API कुंजी जोड़ें।"
+    },
+    "errors": {
+      "general": "खुशी, एक त्रुटि हुई। कृपया पुनः प्रयास करें।",
+      "apiKey": "API प्रमाणीकरण त्रुटि। कृपया अपनी Gemini API कुंजी जांचें।",
+      "quota": "API कोटा पार हो गया। कृपया बाद में पुनः प्रयास करें।",
+      "rateLimit": "बहुत सारे अनुरोध। कृपया पुनः प्रयास करने से पहले कुछ क्षण प्रतीक्षा करें।",
+      "modelOverloaded": "AI मॉडल वर्तमान में अधिभारित है। कृपया कुछ क्षणों में पुनः प्रयास करें।"
+    },
+    "languageSelector": {
+      "label": "भाषा",
+      "tooltip": "भाषा चुनें"
+    },
+    "promotion": {
+      "message": "🎉 बढ़िया खबर! अभी Live Intelligence पर 30% की छूट का आनंद लें! यह असाधारण ऑफर सीमित समय के लिए है। क्या आप इस क्रांतिकारी जेनेरेटिव AI समाधान के बारे में अधिक जानना चाहेंगे?",
+      "acknowledgeButton": "समझ गया!",
+      "acknowledged": "समझ गया!"
+    },
+    "help": {
+      "title": "सहायता / FAQ",
+      "problemResolution": "समस्या हल करें",
+      "faqSearch": "FAQ खोजें",
+      "problemResolutionPrompt": "मेरे पास एक तकनीकी या व्यावसायिक समस्या है और मैं चाहूंगा कि आप इसे हल करने में मेरी मदद करें। क्या आप मुझे चरणबद्ध तरीके से मार्गदर्शन कर सकते हैं?",
+      "faqSearchPrompt": "मैं आपके FAQ में जानकारी खोज रहा हूं। क्या आप आपके उत्पादों और सेवाओं के बारे में अक्सर पूछे जाने वाले प्रश्नों के उत्तर खोजने में मेरी मदद कर सकते हैं?"
+    },
+    "exploreSolutions": "हमारे समाधान देखें",
+    "productRecommendationPrompt": "मैं {{productTitle}} के बारे में और जानना चाहूंगा। क्या आप मुझे इस समाधान को विस्तार से प्रस्तुत कर सकते हैं?"
+  },
+  "liveIntelligenceSuggestions": {
+    "general": {
+      "features": "Live Intelligence की मुख्य विशेषताएं क्या हैं?",
+      "productivity": "Live Intelligence हमारी उत्पादकता को कैसे बेहतर बना सकता है?",
+      "advantages": "अन्य AI समाधानों की तुलना में Live Intelligence के क्या फायदे हैं?"
+    },
+    "ceo": {
+      "transformation": "Live Intelligence हमारे डिजिटल परिवर्तन में कैसे योगदान दे सकता है?",
+      "roi": "Live Intelligence का विशिष्ट ROI क्या है?",
+      "competitive": "Live Intelligence हमें प्रतिस्पर्धात्मक लाभ कैसे दे सकता है?"
+    },
+    "cto": {
+      "integration": "Live Intelligence हमारे मौजूदा सिस्टम के साथ कैसे एकीकृत होता है?",
+      "specs": "Live Intelligence की तकनीकी विशेषताएं क्या हैं?",
+      "security": "Live Intelligence के साथ डेटा सुरक्षा का प्रबंधन कैसे करें?"
+    },
+    "coo": {
+      "processes": "Live Intelligence हमारी परिचालन प्रक्रियाओं को कैसे अनुकूलित कर सकता है?",
+      "kpi": "Live Intelligence के साथ कौन से प्रदर्शन संकेतक बेहतर हो सकते हैं?",
+      "deployment": "हमारे संगठन में बड़े पैमाने पर Live Intelligence को कैसे तैनात करें?"
+    },
+    "cfo": {
+      "pricing": "Live Intelligence का मूल्य निर्धारण मॉडल क्या है?",
+      "costs": "Live Intelligence हमारी परिचालन लागत को कैसे कम कर सकता है?",
+      "savings": "Live Intelligence के साथ हम किन बचतों की उम्मीद कर सकते हैं?"
+    },
+    "ciso": {
+      "data_security": "Live Intelligence डेटा सुरक्षा कैसे सुनिश्चित करता है?",
+      "gdpr": "क्या Live Intelligence GDPR अनुपालन है?",
+      "protection": "संवेदनशील डेटा के लिए कौन से सुरक्षा उपाय हैं?"
+    },
+    "data-leader": {
+      "volume": "Live Intelligence बड़ी मात्रा में डेटा को कैसे संभालता है?",
+      "analytics": "Live Intelligence की विश्लेषणात्मक क्षमताएं क्या हैं?",
+      "integration": "हमारे मौजूदा डेटा स्रोतों को Live Intelligence के साथ कैसे एकीकृत करें?"
+    },
+    "ai-manager": {
+      "models": "Live Intelligence द्वारा कौन से LLM मॉडल समर्थित हैं?",
+      "customization": "Live Intelligence में AI मॉडल को कैसे अनुकूलित करें?",
+      "advances": "Live Intelligence में एकीकृत नवीनतम प्रगति क्या है?"
+    },
+    "telecom-manager": {
+      "network": "Live Intelligence के लिए नेटवर्क आवश्यकताएं क्या हैं?",
+      "infrastructure": "Live Intelligence हमारे संचार बुनियादी ढांचे के साथ कैसे काम करता है?",
+      "deployment": "क्या Live Intelligence को तैनाती के लिए विशेष कॉन्फ़िगरेशन की आवश्यकता है?"
+    }
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "it": "Italiano",
+    "de": "Deutsch",
+    "el": "Ελληνικά",
+    "hi": "हिन्दी",
+    "ar": "العربية"
+  },
+  "product": {
+    "flexibleSDBranch": {
+      "title": "Flexible SD-Branch",
+      "description": "कम लागत के साथ क्लाउड में प्रबंधित एंटरप्राइज नेटवर्क"
+    },
+    "workplaceTogetherWebex": {
+      "title": "Workplace Together",
+      "description": "Orange द्वारा प्रबंधित Cisco टेलीफोनी और सहयोग उपकरण"
+    },
+    "internetPlatinum": {
+      "title": "Internet Platinum",
+      "description": "100% गारंटीशुदा बैंडविड्थ के साथ समर्पित इंटरनेट एक्सेस"
+    },
+    "cloudInfrastructures": {
+      "title": "Cloud Infrastructures",
+      "description": "क्लाउड के साथ चपलता, लचीलापन और प्रदर्शन प्राप्त करें"
+    },
+    "securityAnticipate": {
+      "title": "Security Anticipate",
+      "description": "डिजिटल खतरों का पूर्वानुमान और रोकथाम के लिए सक्रिय साइबर सिक्योरिटी"
+    },
+    "securityDetectRespond": {
+      "title": "Security Detect & Respond",
+      "description": "रीयल-टाइम खतरा पहचान और प्रतिक्रिया"
+    },
+    "professionalServices": {
+      "title": "Professional Services",
+      "description": "आपके डिजिटल परिवर्तन के लिए विशेषज्ञ सहायता"
+    },
+    "liveIntelligence": {
+      "title": "Live Intelligence",
+      "description": "जेनेरेटिव AI के साथ परिचालन दक्षता का अनुकूलन"
+    },
+    "personaSummary": {
+      "unavailable": "व्यक्तिगत सारांश उपलब्ध नहीं है।"
+    },
+    "personaSummary": {
+      "title": "{{name}} के लिए सारांश",
+      "unavailable": "व्यक्तिगत सारांश उपलब्ध नहीं है।"
+    },
+    "evolutionPlatform": {
+      "title": "Evolution Platform",
+      "description": "कनेक्टिविटी, साइबर सिक्योरिटी और क्लाउड सेवाओं का प्लेटफॉर्म"
+    }
+  },
+  "keywords": {
+    "transformation-digitale": "डिजिटल परिवर्तन",
+    "competitivite": "प्रतिस्पर्धात्मकता",
+    "innovation": "नवाचार",
+    "conseil-strategique": "रणनीतिक परामर्श",
+    "architecture-cloud": "क्लाउड आर्किटेक्चर",
+    "scalabilite": "स्केलेबिलिटी",
+    "api-integration": "API और एकीकरण",
+    "migration-systemes": "सिस्टम माइग्रेशन",
+    "efficacite-operationnelle": "परिचालन दक्षता",
+    "automatisation": "स्वचालन",
+    "collaboration": "सहयोग",
+    "gestion-projet": "परियोजना प्रबंधन",
+    "reduction-couts": "लागत में कमी",
+    "roi": "ROI",
+    "finops": "FinOps",
+    "optimisation-budget": "बजट अनुकूलन",
+    "cybersecurite": "साइबर सुरक्षा",
+    "conformite-rgpd": "GDPR अनुपालन",
+    "detection-menaces": "खतरा पहचान",
+    "intelligence-artificielle": "कृत्रिम बुद्धिमत्ता",
+    "analytics": "एनालिटिक्स",
+    "data-platform": "डेटा प्लेटफॉर्म",
+    "ia-generative": "जेनेरेटिव AI",
+    "llm": "LLM",
+    "machine-learning": "मशीन लर्निंग",
+    "sd-wan": "SD-WAN",
+    "connectivite": "कनेक्टिविटी",
+    "telephonie-ip": "IP टेलीफोनी",
+    "accompagnement": "समर्थन",
+    "formation-equipes": "टीम प्रशिक्षण",
+    "support-technique": "तकनीकी सहायता",
+    "maintenance": "रखरखाव"
+  },
+  "personas": {
+    "ceo": {
+      "title": "CEO के लिए समाधान देखें"
+    },
+    "cto": {
+      "title": "CTO के लिए समाधान देखें"
+    },
+    "coo": {
+      "title": "COO के लिए समाधान देखें"
+    },
+    "cfo": {
+      "title": "CFO के लिए समाधान देखें"
+    },
+    "ciso": {
+      "title": "CISO के लिए समाधान देखें"
+    },
+    "data-leader": {
+      "title": "डेटा लीडर्स के लिए समाधान देखें"
+    },
+    "ai-manager": {
+      "title": "AI मैनेजर्स के लिए समाधान देखें"
+    },
+    "telecom-manager": {
+      "title": "टेलीकॉम मैनेजर्स के लिए समाधान देखें"
+    }
+  },
+  "keywordSelector": {
+    "selectedKeywords": "चयनित कीवर्ड",
+    "sortedAlphabetically": "(वर्णानुक्रम में क्रमबद्ध)",
+    "noKeywordsSelected": "कोई कीवर्ड चयनित नहीं",
+    "suggestionsTitle": "आपकी खोज को परिष्कृत करने के लिए सुझाव",
+    "addKeywordTooltip": "खोज को परिष्कृत करने के लिए {{keyword}} जोड़ें",
+    "suggestionsHelp": "ये कीवर्ड मिली हुई पेशकशों से संबंधित हैं और आपकी खोज को परिष्कृत करने में मदद कर सकते हैं",
+    "noSuggestions": "इस समय कोई सुझाव उपलब्ध नहीं है",
+    "suggestionsWillAppear": "परिणामों के आधार पर सुझाव दिखाई देंगे",
+    "removeKeyword": "{{keyword}} हटाएं"
+  },
+  "recommendationExplanation": {
+    "title": "व्यक्तिगत सिफारिशें कैसे काम करती हैं",
+    "helpTooltip": "सिफारिशें कैसे बनाई जाती हैं यह समझने के लिए क्लिक करें",
+    "howItWorks": "यह कैसे काम करता है",
+    "description": "व्यक्तिगत सिफारिशें AI एजेंट के साथ आपके बातचीत के इतिहास का विश्लेषण करके बनाई जाती हैं। आपका अनूठा उपयोगकर्ता पहचानकर्ता हमें आपकी विशिष्ट बातचीत को पुनः प्राप्त करने और विश्लेषण करने की अनुमति देता है।",
+    "processTitle": "सिफारिश निर्माण प्रक्रिया",
+    "step1": "इतिहास संग्रह: हर संदेश और उत्तर आपके उपयोगकर्ता पहचानकर्ता के साथ रिकॉर्ड किया जाता है",
+    "step2": "AI विश्लेषण: एक AI मॉडल आपकी रुचियों की पहचान के लिए आपकी बातचीत की सामग्री का विश्लेषण करता है",
+    "step3": "अंतर्दृष्टि निष्कर्षण: AI आपकी आवश्यकताओं, तकनीकी स्तर और इरादों को निर्धारित करता है",
+    "step4": "सिफारिश निर्माण: प्रासंगिक उत्पादों को विश्वास स्कोर के साथ सुझाया जाता है",
+    "calculationMethod": "सिफारिश गणना विधि",
+    "calculationDescription": "सिफारिशें कई बातचीत मानदंडों पर आधारित हैं:",
+    "criteria1": "AI बातचीत: +20 अंक प्रति बातचीत",
+    "criteria2": "उत्पाद पृष्ठ विज़िट: +15 अंक प्रति देखे गए पृष्ठ",
+    "criteria3": "कार्ट में जोड़ना: +25 अंक प्रति जोड़े गए उत्पाद",
+    "criteria4": "संपर्क जानकारी प्रदान की गई: +30 अंक",
+    "criteria5": "कंपनी प्रोफ़ाइल और पहचाना गया तकनीकी स्तर",
+    "currentUserId": "आपका वर्तमान उपयोगकर्ता पहचानकर्ता",
+    "changeUserId": "उपयोगकर्ता पहचानकर्ता बदलें",
+    "changeUserIdDescription": "आप डेटा संग्रह के साथ नए सिरे से शुरू करने के लिए एक नया पहचानकर्ता सेट कर सकते हैं। यह आपके सिफारिश इतिहास को साफ कर देगा।",
+    "newUserIdPlaceholder": "नया पहचानकर्ता (या यादृच्छिक ID के लिए खाली छोड़ें)",
+    "generateRandom": "यादृच्छिक ID जेनरेट करें",
+    "warning": "चेतावनी: आपका पहचानकर्ता बदलने से आपके सभी मौजूदा सिफारिश डेटा मिट जाएंगे।",
+    "changeButton": "पहचानकर्ता बदलें",
+    "changing": "बदलाव जारी...",
+    "changeSuccess": "पहचानकर्ता सफलतापूर्वक अपडेट किया गया",
+    "changeSuccessMessage": "आपका नया पहचानकर्ता सहेजा गया है। सिफारिशें पुनः जेनरेट होंगी।"
+  },
+  "twoColumnInterface": {
+    "backToKeywords": "कीवर्ड पर वापस जाएं",
+    "customSearch": "कस्टम खोज",
+    "noKeywordsSelected": "कोई कीवर्ड चयनित नहीं",
+    "selectKeywordsToSeeResults": "परिणाम देखने के लिए कीवर्ड चुनें"
+  }
+}

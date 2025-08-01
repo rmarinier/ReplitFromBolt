@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark mode styles */
+@layer base {
+  :root {
+    --color-grey-50: #fafafa;
+    --color-grey-100: #f5f5f5;
+    --color-grey-200: #e5e5e5;
+    --color-grey-300: #d4d4d4;
+    --color-grey-400: #a3a3a3;
+    --color-grey-500: #737373;
+    --color-grey-600: #525252;
+    --color-grey-700: #404040;
+    --color-grey-800: #262626;
+    --color-grey-900: #171717;
+    --color-grey-950: #0a0a0a;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    padding-top: 4rem;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+/* Screen reader only class */
+@layer utilities {
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .focus\:not-sr-only:focus {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 0.5rem 1rem;
+    margin: 0;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+  }
+
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.3s ease-out;
+  }
+
+  .animate-product-card-entry {
+    animation: productCardEntry 0.5s ease-out forwards;
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes productCardEntry {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Reduced opacity for pulsation animations */
+  .opacity-2 {
+    opacity: 0.02;
+  }
+  
+  .opacity-1\.5 {
+    opacity: 0.015;
+  }
+  
+  .opacity-1 {
+    opacity: 0.01;
+  }
+
+  /* Custom z-index for profile banner */
+  .z-51 {
+    z-index: 51;
+  }
+}
+
+/* Persona color classes for keyword buttons */
+@layer components {
+  .persona-ceo {
+    @apply text-purple border-purple hover:bg-purple hover:bg-opacity-10 focus:ring-purple dark:text-purple-dark dark:border-purple-dark dark:hover:bg-purple-dark dark:hover:bg-opacity-20 dark:focus:ring-purple-dark;
+  }
+  
+  .persona-cto {
+    @apply text-brand-blue border-brand-blue hover:bg-brand-blue hover:bg-opacity-10 focus:ring-brand-blue dark:text-brand-blue-dark dark:border-brand-blue-dark dark:hover:bg-brand-blue-dark dark:hover:bg-opacity-20 dark:focus:ring-brand-blue-dark;
+  }
+  
+  .persona-coo {
+    @apply text-brand-green border-brand-green hover:bg-brand-green hover:bg-opacity-10 focus:ring-brand-green dark:text-brand-green-dark dark:border-brand-green-dark dark:hover:bg-brand-green-dark dark:hover:bg-opacity-20 dark:focus:ring-brand-green-dark;
+  }
+  
+  .persona-cfo {
+    @apply text-brand-yellow border-brand-yellow hover:bg-brand-yellow hover:bg-opacity-10 focus:ring-brand-yellow dark:text-brand-yellow-dark dark:border-brand-yellow-dark dark:hover:bg-brand-yellow-dark dark:hover:bg-opacity-20 dark:focus:ring-brand-yellow-dark;
+  }
+  
+  .persona-ciso {
+    @apply text-brand-red border-brand-red hover:bg-brand-red hover:bg-opacity-10 focus:ring-brand-red dark:text-brand-red-dark dark:border-brand-red-dark dark:hover:bg-brand-red-dark dark:hover:bg-opacity-20 dark:focus:ring-brand-red-dark;
+  }
+  
+  .persona-data-leader {
+    @apply text-light-blue border-light-blue hover:bg-light-blue hover:bg-opacity-10 focus:ring-light-blue dark:text-light-blue-dark dark:border-light-blue-dark dark:hover:bg-light-blue-dark dark:hover:bg-opacity-20 dark:focus:ring-light-blue-dark;
+  }
+  
+  .persona-ai-manager {
+    @apply text-light-pink border-light-pink hover:bg-light-pink hover:bg-opacity-10 focus:ring-light-pink dark:text-light-pink-dark dark:border-light-pink-dark dark:hover:bg-light-pink-dark dark:hover:bg-opacity-20 dark:focus:ring-light-pink-dark;
+  }
+  
+  .persona-telecom-manager {
+    @apply text-light-green border-light-green hover:bg-light-green hover:bg-opacity-10 focus:ring-light-green dark:text-light-green-dark dark:border-light-green-dark dark:hover:bg-light-green-dark dark:hover:bg-opacity-20 dark:focus:ring-light-green-dark;
+  }
+}
+
+/* Improved focus styles */
+@layer base {
+  *:focus {
+    outline: 2px solid theme('colors.digital-orange-1');
+    outline-offset: 2px;
+  }
+
+  button:focus,
+  input:focus,
+  textarea:focus {
+    outline: 2px solid theme('colors.digital-orange-1');
+    outline-offset: 2px;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .bg-grey-200 {
+    @apply bg-grey-300;
+  }
+  
+  .text-grey-600 {
+    @apply text-grey-800;
+  }
+  
+  .border-grey-300 {
+    @apply border-grey-500;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .animate-bounce-soft,
+  .animate-pulse-glow,
+  .animate-slide-up,
+  .animate-wave,
+  .animate-pulsation-1,
+  .animate-pulsation-2,
+  .animate-pulsation-3,
+  .animate-fade-in {
+    animation: none !important;
+    transition: none !important;
+  }
+  
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* Print styles */
+@media print {
+  .fixed {
+    display: none;
+  }
+  
+  .bg-gradient-to-br {
+    background: white;
+  }
+  
+  .text-digital-orange-1 {
+    color: black;
+  }
+}

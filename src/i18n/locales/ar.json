@@ -1,0 +1,556 @@
+{
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "retry": "إعادة المحاولة",
+    "close": "إغلاق",
+    "open": "فتح",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "home": "الرئيسية",
+    "contact": "اتصال",
+    "demo": "عرض توضيحي",
+    "learnMore": "اعرف المزيد",
+    "getStarted": "ابدأ",
+    "requestDemo": "اطلب عرضاً توضيحياً",
+    "contactUs": "اتصل بنا"
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "liveIntelligence": "Live Intelligence",
+    "evolutionPlatform": "Evolution Platform",
+    "menu": "القائمة",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "explore": "استكشف حلولنا",
+    "keywords": "الكلمات المفتاحية",
+    "advancedSearch": "بحث متقدم",
+    "conversation": "محادثة",
+    "settings": "الإعدادات"
+  },
+  "homepage": {
+    "skipToContent": "الانتقال إلى المحتوى الرئيسي",
+    "title": "ORBIS Demo",
+    "subtitle": "عارض الذكاء الاصطناعي",
+    "heroTitle": "اكتشف مستقبل",
+    "heroTitleHighlight": "الذكاء الاصطناعي التوليدي",
+    "heroDescription": "استكشف حلول الذكاء الاصطناعي لدينا واكتشف كيف أن التنقل المستقبلي للموقع مدعوم بواسطة Live Intelligence.",
+    "footerCopyright": "© 2025 - عرض توضيحي للذكاء الاصطناعي التوليدي",
+    "exploreSolutionsTitle": "استكشف حلولنا",
+    "exploreSolutionsDescription": "اكتشف مجموعتنا الكاملة من حلول Orange Business لتحويل عملك",
+    "learnMore": "اعرف المزيد",
+    "orbisBusiness": "ORBIS BUSINESS"
+  },
+    "salesConsole": {
+      "title": "وحدة تحكم المبيعات وخدمة العملاء",
+      "description": "الوصول إلى لوحات المعلومات لوكلاء المبيعات ومستشاري خدمة العملاء.",
+      "openButton": "فتح وحدة التحكم",
+    "orbisBusiness": "ORBIS BUSINESS"
+  },
+  "console": {
+    "title": "وحدة تحكم المبيعات وخدمة العملاء",
+    "subtitle": "لوحة معلومات لإدارة المبيعات ودعم العملاء",
+    "refresh": "تحديث",
+    "tabs": {
+      "customerService": "لوحة معلومات خدمة العملاء",
+      "sales": "لوحة معلومات وكيل المبيعات"
+    },
+    "errors": {
+      "loadingChatStats": "خطأ في تحميل إحصائيات الدردشة",
+      "loadingLeads": "خطأ في تحميل ملفات العملاء المحتملين",
+      "loadingStats": "خطأ في تحميل الإحصائيات",
+      "markingContacted": "خطأ في تحديث حالة الاتصال"
+    },
+    "customerService": {
+      "totalUsers": "إجمالي المستخدمين",
+      "totalLeads": "إجمالي العملاء المحتملين",
+      "hotLeads": "العملاء المحتملون الساخنون",
+      "conversionRate": "معدل الاتصال",
+      "chatStats": "إحصائيات محادثات الذكاء الاصطناعي",
+      "overview": "نظرة عامة",
+      "totalMessages": "إجمالي الرسائل",
+      "uniqueUsers": "المستخدمون الفريدون",
+      "avgMessagesPerUser": "متوسط الرسائل/المستخدم",
+      "activity": "النشاط الأخير",
+      "last7Days": "آخر 7 أيام",
+      "last30Days": "آخر 30 يوماً",
+      "byLanguage": "حسب اللغة",
+      "noData": "لا توجد بيانات متاحة",
+      "quickActions": "الإجراءات السريعة",
+      "viewChatHistory": "عرض تاريخ الدردشة"
+    },
+    "sales": {
+      "calculationMethod": "طريقة حساب نقاط العميل المحتمل",
+      "leadScoreExplanation": "يتم حساب نقاط العميل المحتمل (0-100) بناءً على المعايير التالية",
+      "criteria1": "التفاعل مع الذكاء الاصطناعي: +20 نقطة لكل محادثة",
+      "criteria2": "زيارات صفحات المنتجات: +15 نقطة لكل صفحة",
+      "criteria3": "إضافات إلى السلة: +25 نقطة لكل منتج",
+      "criteria4": "تقديم معلومات الاتصال: +30 نقطة",
+      "criteria5": "حجم الشركة (>100 موظف): +10 نقاط",
+      "scoreInterpretation": "التفسير",
+      "hotLead": "80-100: عميل محتمل ساخن جداً (أولوية قصوى)",
+      "warmLead": "60-79: عميل محتمل ساخن (أولوية عالية)",
+      "lukewarmLead": "40-59: عميل محتمل دافئ (أولوية متوسطة)",
+      "coldLead": "0-39: عميل محتمل بارد (أولوية منخفضة)",
+      "leadsTitle": "ملفات العملاء المحتملين",
+      "score": "النقاط",
+      "company": "الشركة",
+      "contact": "الاتصال",
+      "status": "الحالة",
+      "lastContact": "آخر اتصال",
+      "actions": "الإجراءات",
+      "unknownCompany": "شركة غير معروفة",
+      "preferredMethod": "المفضل",
+      "salesReady": "جاهز للبيع",
+      "by": "بواسطة",
+      "neverContacted": "لم يتم الاتصال مطلقاً",
+      "markContacted": "تحديد كمتصل",
+      "alreadyProcessed": "تمت المعالجة بالفعل",
+      "noLeads": "لا توجد عملاء محتملون متاحون",
+      "enterAgentName": "أدخل اسم الوكيل الخاص بك:",
+      "contactedSuccess": "تم تحديد العميل المحتمل كمتصل بنجاح",
+      "contactStatus": {
+        "pending": "في الانتظار",
+        "contacted": "تم الاتصال",
+        "qualified": "مؤهل",
+        "closed": "مغلق",
+        "not_interested": "غير مهتم"
+      }
+    }
+  },
+  "offersList": {
+    "selectOffer": "اختر عرضًا لمعرفة المزيد",
+    "noMatches": "لا توجد عروض تطابق جميع المعايير",
+    "tryRemovingKeywords": "حاول إزالة بعض الكلمات المفتاحية لتوسيع بحثك",
+    "learnMore": "اعرف المزيد",
+    "contactExpert": "تواصل مع خبير",
+    "highMatch": "تطابق عالي ({{score}} نقطة)",
+    "discussOfferPrompt": "أود مناقشة {{productTitle}}. هل يمكنك إعطائي مزيد من المعلومات حول هذا الحل وكيف يمكن أن يلبي احتياجاتي؟"
+  },
+  "liveIntelligence": {
+    "title": "Live Intelligence",
+    "subtitle": "تحسين الكفاءة التشغيلية لفريقك باستخدام الذكاء الاصطناعي التوليدي",
+    "pricingResponse": "لتوصية المستوى المناسب من الخدمة وتزويدك بالتسعير المناسب، يمكنني توصيلك بخبير من Orange Business. هل ترغب في أن أرتب ذلك؟",
+    "heroDescription": "تحسين الكفاءة التشغيلية لفريقك باستخدام الذكاء الاصطناعي التوليدي",
+    "contactDemo": "اتصل بنا للحصول على عرض توضيحي!",
+    "presentationTitle": "بسّط روتين عملك باستخدام الذكاء الاصطناعي التوليدي",
+    "presentationDescription": "أنشئ محتوى مخصص، واحصل على إجابات مخصصة وسياقية لاستفساراتك، واحصل على وصول فوري للمعلومات الأساسية من قواعد البيانات الخاصة بك، وأتمت المهام المتكررة لتحسين الكفاءة.",
+    "videoPresentation": "فيديو تقديمي",
+    "videoSubtitle": "Live Intelligence في العمل",
+    "offerTitle": "تم تصميم Live Intelligence لمواجهة تحديات عملك",
+    "connectExperts": "تواصل مع خبرائنا",
+    "flexibleSolution": {
+      "title": "حل مرن متعدد LLM",
+      "description": "تطبيق SaaS جاهز للاستخدام، قابل للتوسع ومتكيف مع متطلبات الذكاء الاصطناعي التوليدي الخاصة بك.",
+      "features": {
+        "multiLLM": "حل متعدد LLM",
+        "preConfiguredActions": "مكتبة من الإجراءات المُعدة مسبقاً",
+        "documentDatabases": "قواعد بيانات المستندات",
+        "userAccessManagement": "إدارة وصول المستخدمين المستقلة",
+        "conversationHistory": "تاريخ المحادثات",
+        "userDocumentation": "وثائق المستخدم الكاملة",
+        "secureHosting": "استضافة آمنة على البنى التحتية الأوروبية",
+        "webInterface": "واجهة ويب بديهية"
+      }
+    },
+    "sovereignSolution": {
+      "title": "حل سيادي",
+      "description": "تطبيق SaaS جاهز للاستخدام مصمم لضمان أمان وسيادة البيانات الحساسة.",
+      "features": {
+        "webInterface": "واجهة ويب بسيطة وبديهية",
+        "alfredLLM": "Alfred LLM (نموذج لغة كبير) مبني على Llama 3",
+        "ragEngine": "محرك RAG (الاسترجاع المعزز بالتوليد) المدمج",
+        "sharedDatabases": "قواعد بيانات مستندات مشتركة و/أو شخصية",
+        "conversationHistory": "تاريخ المحادثات",
+        "automatedForms": "نماذج معالجة آلية",
+        "dashboards": "لوحات معلومات للتحسين المستمر لقواعد البيانات الوثائقية الخاصة بك",
+        "enterpriseCustomization": "تخصيص المؤسسة والإعداد المسبق الشخصي",
+        "userAccessManagement": "إدارة وصول المستخدمين المستقلة",
+        "userDocumentation": "وثائق المستخدم الكاملة",
+        "secureHosting": "استضافة في فرنسا على Cloud Avenue، آمنة ومُشغلة بواسطة Orange Business"
+      }
+    },
+    "additionalServicesTitle": "اكتشف خدماتنا الإضافية",
+    "additionalServicesDescription": "أثرِ وخصص حلك بمجموعة متنوعة من الخدمات الإضافية، المتاحة أثناء النشر أو لاحقاً.",
+    "additionalServices": {
+      "uiCustomization": {
+        "title": "تخصيص واجهة المستخدم",
+        "description": "خصص واجهة المستخدم بألوان وشعار شركتك"
+      },
+      "apiAccess": {
+        "title": "وصول API",
+        "description": "ادمج Live Intelligence بسهولة في أنظمتك الحالية مع وصول API"
+      },
+      "training": {
+        "title": "التدريب وإدارة التغيير",
+        "description": "استفد من برنامج تدريب ودعم شامل لضمان التكامل الناجح للذكاء الاصطناعي التوليدي في عمليات عملك."
+      },
+      "businessApps": {
+        "title": "تطوير تطبيقات الأعمال وتكامل أنظمة المعلومات",
+        "description": "حسّن عملياتك بتطبيقات أعمال مخصصة متكاملة بالكامل في أنظمة المعلومات الخاصة بك، مستفيدة من الإمكانات الكاملة للذكاء الاصطناعي التوليدي"
+      }
+    },
+    "benefitsTitle": "فوائد Live Intelligence",
+    "benefits": {
+      "performance": {
+        "title": "الأداء والبساطة",
+        "description": "استمتع بواجهة مستخدم بديهية مع أي نموذج لغة (LLM) من اختيارك."
+      },
+      "security": {
+        "title": "الأمان وسيادة البيانات",
+        "description": "اضمن أمان وسيادة بياناتك مع بنية Cloud Avenue التحتية، الموجودة في فرنسا."
+      },
+      "ethics": {
+        "title": "الأخلاق والبصمة البيئية المقللة",
+        "description": "تم تصميم Live Intelligence لتقليل تأثيره البيئي ويحترم ميثاق الذكاء الاصطناعي الأخلاقي والمسؤول لـ Orange."
+      },
+      "support": {
+        "title": "دعم شامل",
+        "description": "تدريب ومرافقة مضمونة من قبل فرق خبراء Orange Business لضمان نجاح مشروعك."
+      },
+      "serenity": {
+        "title": "الطمأنينة",
+        "description": "استفد من التزام Orange وجودة الخدمة، مع بنية تحتية آمنة ودعم على مدار الساعة."
+      }
+    },
+    "ctaTitle": "مستعد لتحويل كفاءتك التشغيلية؟",
+    "ctaDescription": "اكتشف كيف يمكن لـ Live Intelligence أن يثور طريقة عملك مع الذكاء الاصطناعي التوليدي.",
+    "ctaButton": "اطلب عرضاً توضيحياً"
+  },
+  "evolutionPlatform": {
+    "title": "كتالوج Evolution Platform",
+    "subtitle": "صمم ونشر وأدر بسهولة منصة خدمات الاتصال والأمن السيبراني والسحابة التي تتكيف مع احتياجات عملك المتغيرة",
+    "heroDescription": "صمم ونشر وأدر بسهولة منصة خدمات الاتصال والأمن السيبراني والسحابة التي تتكيف مع احتياجات عملك المتغيرة",
+    "contactUs": "اتصل بنا",
+    "presentationTitle": "حرر شبكتك، اشكل المستقبل",
+    "presentationDescription": "تجمع Evolution Platform بين خبرة شركائنا وقوة شبكة Orange Business لتقدم لك نموذجاً جديداً لمنصة عالية الأداء وآمنة من الجيل التالي.",
+    "presentationDetails": "مع Evolution Platform، تستفيد من خدمة إدارة مبسطة تتيح لك تأليف ونشر وتعديل خدمات الاتصال والأمن السيبراني والسحابة حسب الطلب، وفقاً لاحتياجات عملك.",
+    "videoPresentation": "فيديو تقديمي",
+    "videoSubtitle": "مستقبل بنيتك التحتية للشبكة متاح اليوم",
+    "catalogTitle": "مجموعة خدمات غير محدودة وديناميكية",
+    "catalogDescription": "مع وحدات يمكن تجميعها بشكل فردي أو مع حزم الخدمات المحددة مسبقاً والمعيارية، يمكنك إطلاق إبداعك وتشكيل سلسلة مكونات تكنولوجيا المعلومات والشبكة الخاصة بك دون عناء وفقاً لاحتياجاتك.",
+    "connectExperts": "تواصل مع خبرائنا",
+    "onDemandCloudConnect": {
+      "title": "On demand Cloud Connect",
+      "description": "مع On demand Cloud Connect، يمكنك إنشاء وتعديل وصولك إلى مقدمي الخدمات السحابية الرئيسيين في جميع أنحاء العالم في الوقت الفعلي وبشكل مستقل.",
+      "features": {
+        "nativeAccess": "استفد من الوصول الأصلي وعالي التوفر إلى قادة السحابة",
+        "dedicatedConnectors": "الوصول إلى موصلات سحابية مخصصة، مرتبطة بأفضل شبكات Orange Business",
+        "independentConfiguration": "أنتج وكوّن اتصالاتك بشكل مستقل"
+      }
+    },
+    "reinventTitle": "أعد اختراع استهلاك البنية التحتية للشبكة",
+    "reinventDescription": "مع Evolution Platform، استمتع بنهج جديد للبنية التحتية للشبكة، حيث يتم دمج الأداء والأمان والمرونة لتحويل تجربتك الرقمية.",
+    "keyFeatures": {
+      "cloudExperience": {
+        "title": "تجربة عميل مستوحاة من السحابة",
+        "description": "احصل على بنية تحتية تقدم نفس مستوى المرونة وقابلية التوسع مثل السحابة، مع حلول مصممة للنشر والتعديل حسب الطلب."
+      },
+      "systemManagement": {
+        "title": "الإدارة المثلى لأنظمة تكنولوجيا المعلومات الخاصة بك",
+        "description": "استفد من الرؤية الكاملة لتكنولوجيا المعلومات الخاصة بك والبيانات الملموسة لتحسين اكتشاف وحل المشاكل المحتملة."
+      },
+      "adaptedSupport": {
+        "title": "دعم متكيف مع احتياجات تكنولوجيا المعلومات الخاصة بك",
+        "description": "اضمن نجاح تحولك باختيار المساعدة التي تحتاجها، من الإدارة المستقلة إلى الدعم الكامل من Orange Business."
+      }
+    },
+    "adaptivePlatformTitle": "منصة تكيفية مع إدارة مركزية",
+    "adaptivePlatformDescription": "باستخدام إما وحدة تحكم Evolution Platform أو واجهتك الخاصة عبر واجهات برمجة التطبيقات، قم بتأليف ونشر وتعديل خدمات الاتصال والأمن السيبراني والسحابة حسب الطلب وبشكل مستقل.",
+    "managementConsole": "وحدة تحكم الإدارة",
+    "managementSubtitle": "واجهة مركزية لجميع خدماتك",
+    "benefitsTitle": "مزايا Evolution Platform",
+    "benefits": {
+      "costControl": {
+        "title": "السيطرة الكاملة على تكاليفك",
+        "description": "احتفظ بالسيطرة على تكاليفك مع تقدير في الوقت الفعلي لاستهلاكك ودفع تناسبي يومي."
+      },
+      "easyIntegration": {
+        "title": "التكامل السهل",
+        "description": "انشر حلولاً كاملة ومتماسكة بفضل قدرة Evolution Platform على التكامل بسهولة مع الأنظمة والتطبيقات الأخرى."
+      },
+      "enhancedSecurity": {
+        "title": "الأمان المعزز",
+        "description": "احم بياناتك الحساسة بميزات الأمان الأصلية المتقدمة لـ Evolution Platform، التي تضمن سرية وسلامة وتوفر أنظمتك."
+      },
+      "sustainableInfrastructure": {
+        "title": "بنية تحتية مستدامة ومرنة",
+        "description": "استفد من بنية تحتية مستدامة وحديثة وتنافسية مع خدمات مصممة للنشر والتعديل وفقاً لتطور عملك والسوق."
+      }
+    },
+    "whyOrangeTitle": "لماذا تختار Orange Business؟",
+    "whyOrange": {
+      "oneStopShop": {
+        "title": "Orange Business: متجرك الشامل",
+        "description": "بفضل التكامل الأصلي لخدمات شركائنا على شبكة Orange Business، نحن قادرون على التدخل في جميع الحلول المنشورة."
+      },
+      "globalNetwork": {
+        "title": "شبكة عالمية عالية الجودة",
+        "description": "استفد من حلول عالية الأداء وعالية السرعة والتغطية الدولية مع شبكتنا عالية الشعيرات."
+      },
+      "analysts": {
+        "title": "المحللون متفقون...",
+        "description": "للسنة الـ23 على التوالي، تواصل Orange Business الحفاظ على موقعها بين القادة في Magic Quadrant من Gartner لخدمات WAN العالمية 2024."
+      }
+    },
+    "partnersTitle": "شركاؤنا",
+    "ctaTitle": "مستعد لتحويل بنيتك التحتية للشبكة؟",
+    "ctaDescription": "اكتشف كيف يمكن لـ Evolution Platform أن تثور نهجك للبنية التحتية للشبكة بالمرونة والأمان والأداء.",
+    "ctaButton": "اطلب عرضاً توضيحياً"
+  },
+  "aiAgent": {
+    "title": "وكيل ORBIS",
+    "status": {
+      "online": "متصل",
+      "configRequired": "مطلوب تكوين"
+    },
+    "welcomeMessage": "مرحباً 👋 يمكنني مساعدتك في اكتشاف حل Live Intelligence من Orange Business. هل لديك دقيقة؟",
+    "thinking": "أنا أفكر...",
+    "placeholder": "اكتب رسالتك...",
+    "send": "إرسال الرسالة",
+    "close": "إغلاق المحادثة",
+    "open": "فتح المحادثة مع الذكاء الاصطناعي",
+    "tooltip": "انقر للدردشة مع الذكاء الاصطناعي",
+    "clearConversation": "إعادة ضبط المحادثة",
+    "configWarning": {
+      "title": "مطلوب تكوين",
+      "message": "أضف مفتاح API الخاص بـ Gemini في ملف .env لتفعيل الذكاء الاصطناعي."
+    },
+    "errors": {
+      "general": "عذراً، حدث خطأ. يرجى المحاولة مرة أخرى.",
+      "apiKey": "خطأ في مصادقة API. يرجى التحقق من مفتاح API الخاص بـ Gemini.",
+      "quota": "تم تجاوز حصة API. يرجى المحاولة لاحقاً.",
+      "rateLimit": "طلبات كثيرة جداً. يرجى الانتظار قليلاً قبل المحاولة مرة أخرى.",
+      "modelOverloaded": "نموذج الذكاء الاصطناعي محمّل بشكل زائد حالياً. يرجى المحاولة مرة أخرى خلال لحظات قليلة."
+    },
+    "languageSelector": {
+      "label": "اللغة",
+      "tooltip": "اختر اللغة"
+    },
+    "promotion": {
+      "message": "🎉 أخبار رائعة! استمتع بخصم 30% على Live Intelligence الآن! هذا العرض الاستثنائي محدود الوقت. هل ترغب في معرفة المزيد عن حل الذكاء الاصطناعي التوليدي الثوري هذا؟",
+      "acknowledgeButton": "فهمت!",
+      "acknowledged": "فهمت!"
+    },
+    "help": {
+      "title": "مساعدة / الأسئلة الشائعة",
+      "problemResolution": "حل مشكلة",
+      "faqSearch": "البحث في الأسئلة الشائعة",
+      "problemResolutionPrompt": "لدي مشكلة تقنية أو تجارية وأود منك مساعدتي في حلها. هل يمكنك إرشادي خطوة بخطوة؟",
+      "faqSearchPrompt": "أبحث عن معلومات في الأسئلة الشائعة الخاصة بكم. هل يمكنك مساعدتي في العثور على إجابات للأسئلة المتكررة حول منتجاتكم وخدماتكم؟"
+    },
+    "exploreSolutions": "استكشف حلولنا",
+    "productRecommendationPrompt": "أود معرفة المزيد عن {{productTitle}}. هل يمكنك تقديم هذا الحل لي بالتفصيل؟"
+  },
+  "liveIntelligenceSuggestions": {
+    "general": {
+      "features": "ما هي الميزات الرئيسية لـ Live Intelligence؟",
+      "productivity": "كيف يمكن لـ Live Intelligence تحسين إنتاجيتنا؟",
+      "advantages": "ما هي مزايا Live Intelligence مقارنة بحلول الذكاء الاصطناعي الأخرى؟"
+    },
+    "ceo": {
+      "transformation": "كيف يمكن لـ Live Intelligence المساهمة في تحولنا الرقمي؟",
+      "roi": "ما هو العائد على الاستثمار النموذجي لـ Live Intelligence؟",
+      "competitive": "كيف يمكن لـ Live Intelligence أن يمنحنا ميزة تنافسية؟"
+    },
+    "cto": {
+      "integration": "كيف يتكامل Live Intelligence مع أنظمتنا الحالية؟",
+      "specs": "ما هي المواصفات التقنية لـ Live Intelligence؟",
+      "security": "كيفية إدارة أمان البيانات مع Live Intelligence؟"
+    },
+    "coo": {
+      "processes": "كيف يمكن لـ Live Intelligence تحسين عملياتنا التشغيلية؟",
+      "kpi": "ما هي مؤشرات الأداء التي يمكن تحسينها باستخدام Live Intelligence؟",
+      "deployment": "كيفية نشر Live Intelligence على نطاق واسع في مؤسستنا؟"
+    },
+    "cfo": {
+      "pricing": "ما هو نموذج التسعير لـ Live Intelligence؟",
+      "costs": "كيف يمكن لـ Live Intelligence تقليل تكاليفنا التشغيلية؟",
+      "savings": "ما هي الوفورات التي يمكن أن نتوقعها مع Live Intelligence؟"
+    },
+    "ciso": {
+      "data_security": "كيف يضمن Live Intelligence أمان البيانات؟",
+      "gdpr": "هل Live Intelligence متوافق مع GDPR؟",
+      "protection": "ما هي تدابير الحماية المطبقة للبيانات الحساسة؟"
+    },
+    "data-leader": {
+      "volume": "كيف يتعامل Live Intelligence مع كميات كبيرة من البيانات؟",
+      "analytics": "ما هي قدرات التحليل في Live Intelligence؟",
+      "integration": "كيفية دمج مصادر البيانات الحالية لدينا مع Live Intelligence؟"
+    },
+    "ai-manager": {
+      "models": "ما هي نماذج LLM المدعومة من قبل Live Intelligence؟",
+      "customization": "كيفية تخصيص نماذج الذكاء الاصطناعي في Live Intelligence؟",
+      "advances": "ما هي أحدث التطورات المدمجة في Live Intelligence؟"
+    },
+    "telecom-manager": {
+      "network": "ما هي متطلبات الشبكة لـ Live Intelligence؟",
+      "infrastructure": "كيف يعمل Live Intelligence مع بنيتنا التحتية للاتصالات؟",
+      "deployment": "هل يتطلب Live Intelligence تكوينات خاصة للنشر؟"
+    }
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "it": "Italiano",
+    "de": "Deutsch",
+    "el": "Ελληνικά",
+    "hi": "हिन्दी",
+    "ar": "العربية"
+  },
+  "product": {
+    "flexibleSDBranch": {
+      "title": "Flexible SD-Branch",
+      "description": "شبكة مؤسسية مُدارة سحابياً بتكاليف مخفضة"
+    },
+    "workplaceTogetherWebex": {
+      "title": "Workplace Together",
+      "description": "أدوات الهاتف والتعاون من Cisco مُدارة بواسطة Orange"
+    },
+    "internetPlatinum": {
+      "title": "Internet Platinum",
+      "description": "وصول إنترنت مخصص بعرض نطاق مضمون 100%"
+    },
+    "cloudInfrastructures": {
+      "title": "Cloud Infrastructures",
+      "description": "احصل على المرونة والمقاومة والأداء مع السحابة"
+    },
+    "securityAnticipate": {
+      "title": "Security Anticipate",
+      "description": "أمن سيبراني استباقي لتوقع ومنع التهديدات الرقمية"
+    },
+    "securityDetectRespond": {
+      "title": "Security Detect & Respond",
+      "description": "كشف التهديدات في الوقت الفعلي والاستجابة لها"
+    },
+    "professionalServices": {
+      "title": "Professional Services",
+      "description": "دعم الخبراء لتحولك الرقمي"
+    },
+    "liveIntelligence": {
+      "title": "Live Intelligence",
+      "description": "تحسين الكفاءة التشغيلية بالذكاء الاصطناعي التوليدي"
+    },
+    "personaSummary": {
+      "unavailable": "الملخص المخصص غير متوفر."
+    },
+    "personaSummary": {
+      "title": "ملخص لـ {{name}}",
+      "unavailable": "الملخص المخصص غير متوفر."
+    },
+    "evolutionPlatform": {
+      "title": "Evolution Platform",
+      "description": "منصة خدمات الاتصال والأمن السيبراني والسحابة"
+    }
+  },
+  "keywords": {
+    "transformation-digitale": "التحول الرقمي",
+    "competitivite": "القدرة التنافسية",
+    "innovation": "الابتكار",
+    "conseil-strategique": "الاستشارات الاستراتيجية",
+    "architecture-cloud": "بنية السحابة",
+    "scalabilite": "قابلية التوسع",
+    "api-integration": "API والتكامل",
+    "migration-systemes": "ترحيل الأنظمة",
+    "efficacite-operationnelle": "الكفاءة التشغيلية",
+    "automatisation": "الأتمتة",
+    "collaboration": "التعاون",
+    "gestion-projet": "إدارة المشاريع",
+    "reduction-couts": "تخفيض التكاليف",
+    "roi": "العائد على الاستثمار",
+    "finops": "العمليات المالية",
+    "optimisation-budget": "تحسين الميزانية",
+    "cybersecurite": "الأمن السيبراني",
+    "conformite-rgpd": "الامتثال لـ GDPR",
+    "detection-menaces": "كشف التهديدات",
+    "intelligence-artificielle": "الذكاء الاصطناعي",
+    "analytics": "التحليلات",
+    "data-platform": "منصة البيانات",
+    "ia-generative": "الذكاء الاصطناعي التوليدي",
+    "llm": "نماذج اللغة الكبيرة",
+    "machine-learning": "تعلم الآلة",
+    "sd-wan": "SD-WAN",
+    "connectivite": "الاتصال",
+    "telephonie-ip": "هاتف IP",
+    "accompagnement": "المرافقة",
+    "formation-equipes": "تدريب الفرق",
+    "support-technique": "الدعم التقني",
+    "maintenance": "الصيانة"
+  },
+  "personas": {
+    "ceo": {
+      "title": "عرض الحلول للرؤساء التنفيذيين"
+    },
+    "cto": {
+      "title": "عرض الحلول لمديري التكنولوجيا"
+    },
+    "coo": {
+      "title": "عرض الحلول لمديري العمليات"
+    },
+    "cfo": {
+      "title": "عرض الحلول للمديرين الماليين"
+    },
+    "ciso": {
+      "title": "عرض الحلول لمديري أمن المعلومات"
+    },
+    "data-leader": {
+      "title": "عرض الحلول لقادة البيانات"
+    },
+    "ai-manager": {
+      "title": "عرض الحلول لمديري الذكاء الاصطناعي"
+    },
+    "telecom-manager": {
+      "title": "عرض الحلول لمديري الاتصالات"
+    }
+  },
+  "keywordSelector": {
+    "selectedKeywords": "الكلمات المفتاحية المحددة",
+    "sortedAlphabetically": "(مرتبة أبجديًا)",
+    "noKeywordsSelected": "لم يتم تحديد كلمات مفتاحية",
+    "suggestionsTitle": "اقتراحات لتحسين بحثك",
+    "addKeywordTooltip": "إضافة {{keyword}} لتحسين البحث",
+    "suggestionsHelp": "هذه الكلمات المفتاحية مرتبطة بالعروض التي تم العثور عليها ويمكن أن تساعدك في تحسين بحثك",
+    "noSuggestions": "لا توجد اقتراحات متاحة في الوقت الحالي",
+    "suggestionsWillAppear": "ستظهر الاقتراحات بناءً على النتائج",
+    "removeKeyword": "إزالة {{keyword}}"
+  },
+  "recommendationExplanation": {
+    "title": "كيف تعمل التوصيات الشخصية",
+    "helpTooltip": "انقر لفهم كيفية إنشاء التوصيات",
+    "howItWorks": "كيف يعمل",
+    "description": "يتم إنشاء التوصيات الشخصية من خلال تحليل تاريخ محادثاتك مع وكيل الذكاء الاصطناعي. معرف المستخدم الفريد الخاص بك يسمح لنا باسترداد وتحليل تفاعلاتك المحددة.",
+    "processTitle": "عملية إنشاء التوصيات",
+    "step1": "جمع التاريخ: يتم تسجيل كل رسالة واستجابة مع معرف المستخدم الخاص بك",
+    "step2": "تحليل الذكاء الاصطناعي: يحلل نموذج الذكاء الاصطناعي محتوى تبادلاتك لتحديد اهتماماتك",
+    "step3": "استخراج الرؤى: يحدد الذكاء الاصطناعي احتياجاتك ومستواك التقني ونواياك",
+    "step4": "إنشاء التوصيات: يتم اقتراح المنتجات ذات الصلة مع درجة ثقة",
+    "calculationMethod": "طريقة حساب التوصيات",
+    "calculationDescription": "تستند التوصيات إلى عدة معايير تفاعل:",
+    "criteria1": "التفاعل مع الذكاء الاصطناعي: +20 نقطة لكل محادثة",
+    "criteria2": "زيارات صفحات المنتجات: +15 نقطة لكل صفحة مشاهدة",
+    "criteria3": "إضافات إلى السلة: +25 نقطة لكل منتج مضاف",
+    "criteria4": "معلومات الاتصال المقدمة: +30 نقطة",
+    "criteria5": "ملف الشركة والمستوى التقني المكتشف",
+    "currentUserId": "معرف المستخدم الحالي الخاص بك",
+    "changeUserId": "تغيير معرف المستخدم",
+    "changeUserIdDescription": "يمكنك تعيين معرف جديد للبدء من جديد مع جمع البيانات. سيؤدي هذا إلى مسح تاريخ التوصيات الخاص بك.",
+    "newUserIdPlaceholder": "معرف جديد (أو اتركه فارغاً لمعرف عشوائي)",
+    "generateRandom": "إنشاء معرف عشوائي",
+    "warning": "تحذير: تغيير معرفك سيمحو جميع بيانات التوصيات الموجودة لديك.",
+    "changeButton": "تغيير المعرف",
+    "changing": "جاري التغيير...",
+    "changeSuccess": "تم تحديث المعرف بنجاح",
+    "changeSuccessMessage": "تم حفظ معرفك الجديد. ستتجدد التوصيات."
+  },
+  "twoColumnInterface": {
+    "backToKeywords": "العودة إلى الكلمات المفتاحية",
+    "customSearch": "بحث مخصص",
+    "noKeywordsSelected": "لم يتم تحديد كلمات مفتاحية",
+    "selectKeywordsToSeeResults": "حدد الكلمات المفتاحية لرؤية النتائج"
+  }
+}

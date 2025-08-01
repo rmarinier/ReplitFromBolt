@@ -1,0 +1,555 @@
+{
+  "common": {
+    "loading": "Caricamento...",
+    "error": "Errore",
+    "retry": "Riprova",
+    "close": "Chiudi",
+    "open": "Apri",
+    "save": "Salva",
+    "cancel": "Annulla",
+    "confirm": "Conferma",
+    "back": "Indietro",
+    "next": "Avanti",
+    "previous": "Precedente",
+    "home": "Home",
+    "contact": "Contatto",
+    "demo": "Demo",
+    "learnMore": "Scopri di più",
+    "getStarted": "Inizia",
+    "requestDemo": "Richiedi una demo",
+    "contactUs": "Contattaci"
+  },
+  "navigation": {
+    "home": "Home",
+    "products": "Prodotti",
+    "liveIntelligence": "Live Intelligence",
+    "evolutionPlatform": "Evolution Platform",
+    "menu": "Menu",
+    "openMenu": "Apri menu",
+    "closeMenu": "Chiudi menu",
+    "explore": "Esplora le nostre soluzioni",
+    "keywords": "Parole chiave",
+    "advancedSearch": "Ricerca avanzata",
+    "conversation": "Conversazione",
+    "settings": "Impostazioni"
+  },
+  "homepage": {
+    "skipToContent": "Vai al contenuto principale",
+    "title": "ORBIS Demo",
+    "subtitle": "Dimostratore di intelligenza artificiale",
+    "heroTitle": "Scopri il Futuro dell'",
+    "heroTitleHighlight": "IA Generativa",
+    "heroDescription": "Esplora le nostre soluzioni di intelligenza artificiale e scopri come la futura navigazione del sito alimentata da Live Intelligence.",
+    "footerCopyright": "© 2025 - Dimostrazione di intelligenza artificiale generativa",
+    "exploreSolutionsTitle": "Esplora le nostre soluzioni",
+    "exploreSolutionsDescription": "Scopri la nostra gamma completa di soluzioni Orange Business per trasformare la tua azienda",
+    "learnMore": "Scopri di più",
+    "orbisBusiness": "ORBIS BUSINESS"
+  },
+  "offersList": {
+    "selectOffer": "Seleziona un'offerta per saperne di più",
+    "noMatches": "Nessuna offerta corrisponde a tutti i criteri",
+    "tryRemovingKeywords": "Prova a rimuovere alcune parole chiave per ampliare la tua ricerca",
+    "learnMore": "Scopri di più",
+    "contactExpert": "Contatta un esperto",
+    "highMatch": "Corrispondenza elevata ({{score}} pt)",
+    "discussOfferPrompt": "Vorrei discutere di {{productTitle}}. Puoi darmi maggiori informazioni su questa soluzione e come potrebbe soddisfare le mie esigenze?"
+  },
+  "liveIntelligence": {
+    "title": "Live Intelligence",
+    "subtitle": "Ottimizzazione dell'efficienza operativa del tuo team con l'IA generativa",
+    "pricingResponse": "Per consigliarti il livello di servizio giusto e fornirti il prezzo appropriato, posso metterti in contatto con un esperto Orange Business. Vorresti che lo organizzassi?",
+    "heroDescription": "Ottimizzazione dell'efficienza operativa del tuo team con l'IA generativa",
+    "contactDemo": "Contattaci per una demo!",
+    "presentationTitle": "Semplifica la tua routine di lavoro con l'IA generativa",
+    "presentationDescription": "Genera contenuti personalizzati, ricevi risposte personalizzate e contestualizzate alle tue domande, accedi istantaneamente alle informazioni chiave dei tuoi database e automatizza le attività ripetitive per migliorare l'efficienza.",
+    "videoPresentation": "Video di presentazione",
+    "videoSubtitle": "Live Intelligence in azione",
+    "offerTitle": "Live Intelligence è progettato per rispondere alle tue sfide aziendali",
+    "connectExperts": "Connettiti con i nostri esperti",
+    "flexibleSolution": {
+      "title": "Una soluzione multi-LLM flessibile",
+      "description": "Un'applicazione SaaS chiavi in mano, scalabile e adattata alle tue esigenze di IA generativa.",
+      "features": {
+        "multiLLM": "Soluzione multi-LLM",
+        "preConfiguredActions": "Libreria di azioni pre-configurate",
+        "documentDatabases": "Database documentali",
+        "userAccessManagement": "Gestione autonoma degli accessi utente",
+        "conversationHistory": "Cronologia delle conversazioni",
+        "userDocumentation": "Documentazione utente completa",
+        "secureHosting": "Hosting sicuro su infrastrutture europee",
+        "webInterface": "Interfaccia web intuitiva"
+      }
+    },
+    "sovereignSolution": {
+      "title": "Una soluzione sovrana",
+      "description": "Un'applicazione SaaS chiavi in mano progettata per garantire la sicurezza e la sovranità dei dati sensibili.",
+      "features": {
+        "webInterface": "Interfaccia web semplice e intuitiva",
+        "alfredLLM": "Alfred LLM (Large Language model) basato su Llama 3",
+        "ragEngine": "Motore RAG (Retrieval Augmented Generation) integrato",
+        "sharedDatabases": "Database documentali condivisi e/o personali",
+        "conversationHistory": "Cronologia delle conversazioni",
+        "automatedForms": "Moduli di elaborazione automatizzati",
+        "dashboards": "Dashboard per l'ottimizzazione continua dei tuoi database documentali",
+        "enterpriseCustomization": "Personalizzazione aziendale e pre-preparazione personale",
+        "userAccessManagement": "Gestione autonoma degli accessi utente",
+        "userDocumentation": "Documentazione utente completa",
+        "secureHosting": "Hosting in Francia su Cloud Avenue, sicuro e gestito da Orange Business"
+      }
+    },
+    "additionalServicesTitle": "Scopri i nostri servizi aggiuntivi",
+    "additionalServicesDescription": "Arricchisci e personalizza la tua soluzione con una varietà di servizi aggiuntivi, disponibili durante il deployment o successivamente.",
+    "additionalServices": {
+      "uiCustomization": {
+        "title": "Personalizzazione dell'interfaccia utente",
+        "description": "Personalizza l'interfaccia utente con i colori e il logo della tua azienda"
+      },
+      "apiAccess": {
+        "title": "Accesso API",
+        "description": "Integra facilmente Live Intelligence nei tuoi sistemi esistenti con accesso API"
+      },
+      "training": {
+        "title": "Formazione e gestione del cambiamento",
+        "description": "Beneficia di un programma completo di formazione e supporto per garantire un'integrazione di successo dell'IA generativa nei tuoi processi aziendali."
+      },
+      "businessApps": {
+        "title": "Sviluppo di applicazioni aziendali e integrazione dei sistemi informativi",
+        "description": "Ottimizza le tue operazioni con applicazioni aziendali personalizzate completamente integrate nei tuoi sistemi informativi, sfruttando tutto il potenziale dell'IA generativa"
+      }
+    },
+    "benefitsTitle": "Vantaggi di Live Intelligence",
+    "benefits": {
+      "performance": {
+        "title": "Prestazioni e semplicità",
+        "description": "Goditi un'interfaccia utente intuitiva con qualsiasi modello linguistico (LLM) di tua scelta."
+      },
+      "security": {
+        "title": "Sicurezza e sovranità dei dati",
+        "description": "Garantisci la sicurezza e la sovranità dei tuoi dati con l'infrastruttura Cloud Avenue, situata in Francia."
+      },
+      "ethics": {
+        "title": "Etica e impronta ambientale minimizzata",
+        "description": "Live Intelligence è progettato per minimizzare il suo impatto ambientale e rispetta la carta IA Etica e Responsabile di Orange."
+      },
+      "support": {
+        "title": "Supporto end-to-end",
+        "description": "Formazione e accompagnamento assicurati dai team esperti di Orange Business per garantire il successo del tuo progetto."
+      },
+      "serenity": {
+        "title": "Serenità",
+        "description": "Beneficia dell'impegno e della qualità del servizio di Orange, con un'infrastruttura sicura e supporto 24/7."
+      }
+    },
+    "ctaTitle": "Pronto a trasformare la tua efficienza operativa?",
+    "ctaDescription": "Scopri come Live Intelligence può rivoluzionare il tuo modo di lavorare con l'IA generativa.",
+    "ctaButton": "Richiedi una dimostrazione"
+  },
+  "evolutionPlatform": {
+    "title": "Catalogo Evolution Platform",
+    "subtitle": "Progetta, distribuisci e gestisci facilmente una piattaforma di servizi di connettività, cybersicurezza e cloud che si adatta alle esigenze in evoluzione della tua azienda",
+    "heroDescription": "Progetta, distribuisci e gestisci facilmente una piattaforma di servizi di connettività, cybersicurezza e cloud che si adatta alle esigenze in evoluzione della tua azienda",
+    "contactUs": "Contattaci",
+    "presentationTitle": "Libera la tua rete, plasma il futuro",
+    "presentationDescription": "Evolution Platform combina l'expertise dei nostri partner con la potenza della rete Orange Business per offrirti un nuovo modello di piattaforma ad alte prestazioni e sicura di nuova generazione.",
+    "presentationDetails": "Con Evolution Platform, benefici di un servizio di gestione semplificato che ti permette di comporre, distribuire e regolare i tuoi servizi di connettività, cybersicurezza e cloud su richiesta, secondo le esigenze della tua azienda.",
+    "videoPresentation": "Video di presentazione",
+    "videoSubtitle": "Il futuro delle tue infrastrutture di rete disponibile oggi",
+    "catalogTitle": "Una gamma di servizi illimitata e dinamica",
+    "catalogDescription": "Con moduli che possono essere assemblati individualmente o con i nostri pacchetti di servizi predefiniti e standardizzati, puoi liberare la tua creatività e plasmare senza sforzo la tua catena di componenti IT e di rete secondo le tue esigenze.",
+    "connectExperts": "Connettiti con i nostri esperti",
+    "onDemandCloudConnect": {
+      "title": "On demand Cloud Connect",
+      "description": "Con On demand Cloud Connect, puoi creare e modificare i tuoi accessi ai principali fornitori di cloud in tutto il mondo in tempo reale e in autonomia.",
+      "features": {
+        "nativeAccess": "Beneficia di un accesso nativo e ad alta disponibilità ai leader del cloud",
+        "dedicatedConnectors": "Accedi a connettori cloud dedicati, collegati al meglio delle reti Orange Business",
+        "independentConfiguration": "Produci e configura le tue connessioni in modo indipendente"
+      }
+    },
+    "reinventTitle": "Reinventa il tuo consumo di infrastruttura di rete",
+    "reinventDescription": "Con Evolution Platform, goditi un nuovo approccio all'infrastruttura di rete, dove prestazioni, sicurezza e flessibilità sono integrate per trasformare la tua esperienza digitale.",
+    "keyFeatures": {
+      "cloudExperience": {
+        "title": "Esperienza cliente ispirata al cloud",
+        "description": "Ottieni un'infrastruttura che offre lo stesso livello di flessibilità e scalabilità del cloud, con soluzioni progettate per essere distribuite e regolate su richiesta."
+      },
+      "systemManagement": {
+        "title": "Gestione ottimale dei tuoi sistemi IT",
+        "description": "Beneficia di una visibilità completa del tuo IT e di dati concreti per ottimizzare il rilevamento e la risoluzione di potenziali problemi."
+      },
+      "adaptedSupport": {
+        "title": "Supporto adattato alle tue esigenze IT",
+        "description": "Garantisci il successo della tua trasformazione scegliendo l'assistenza di cui hai bisogno, dalla gestione autonoma al supporto completo di Orange Business."
+      }
+    },
+    "adaptivePlatformTitle": "Una piattaforma adattiva con gestione centralizzata",
+    "adaptivePlatformDescription": "Utilizzando sia la console Evolution Platform che la tua interfaccia tramite API, componi, distribuisci e regola i tuoi servizi di connettività, cybersicurezza e cloud su richiesta e in autonomia.",
+    "managementConsole": "Console di gestione",
+    "managementSubtitle": "Interfaccia centralizzata per tutti i tuoi servizi",
+    "benefitsTitle": "I vantaggi di Evolution Platform",
+    "benefits": {
+      "costControl": {
+        "title": "Controllo totale dei tuoi costi",
+        "description": "Mantieni il controllo dei tuoi costi con una stima in tempo reale del tuo consumo e un pagamento pro-rata giornaliero."
+      },
+      "easyIntegration": {
+        "title": "Integrazione facile",
+        "description": "Distribuisci soluzioni complete e coerenti grazie alla capacità di Evolution Platform di integrarsi facilmente con altri sistemi e applicazioni."
+      },
+      "enhancedSecurity": {
+        "title": "Sicurezza rafforzata",
+        "description": "Proteggi i tuoi dati sensibili con le funzionalità di sicurezza native avanzate di Evolution Platform, che garantiscono la riservatezza, l'integrità e la disponibilità dei tuoi sistemi."
+      },
+      "sustainableInfrastructure": {
+        "title": "Infrastruttura sostenibile e flessibile",
+        "description": "Beneficia di un'infrastruttura sostenibile, moderna e competitiva con servizi progettati per essere distribuiti e regolati secondo l'evoluzione della tua azienda e del mercato."
+      }
+    },
+    "whyOrangeTitle": "Perché scegliere Orange Business?",
+    "whyOrange": {
+      "oneStopShop": {
+        "title": "Orange Business: il tuo sportello unico",
+        "description": "Grazie all'integrazione nativa dei servizi dei nostri partner sulla rete Orange Business, siamo in grado di intervenire su tutte le soluzioni distribuite."
+      },
+      "globalNetwork": {
+        "title": "Una rete globale di alta qualità",
+        "description": "Beneficia di soluzioni ad alte prestazioni, ad alta velocità e copertura internazionale con la nostra rete ad alta capillarità."
+      },
+      "analysts": {
+        "title": "Gli analisti sono d'accordo...",
+        "description": "Per il 23° anno consecutivo, Orange Business continua a mantenere la sua posizione tra i Leader nel Magic Quadrant di Gartner per i servizi WAN globali 2024."
+      }
+    },
+    "partnersTitle": "I nostri partner",
+    "ctaTitle": "Pronto a trasformare la tua infrastruttura di rete?",
+    "ctaDescription": "Scopri come Evolution Platform può rivoluzionare il tuo approccio all'infrastruttura di rete con flessibilità, sicurezza e prestazioni.",
+    "ctaButton": "Richiedi una dimostrazione"
+  },
+  "aiAgent": {
+    "title": "Agente ORBIS",
+    "status": {
+      "online": "Online",
+      "configRequired": "Configurazione richiesta"
+    },
+    "welcomeMessage": "Ciao 👋 Posso aiutarti a scoprire la soluzione Live Intelligence di Orange Business. Hai un minuto?",
+    "thinking": "Sto pensando...",
+    "placeholder": "Digita il tuo messaggio...",
+    "send": "Invia messaggio",
+    "close": "Chiudi chat",
+    "open": "Apri chat con IA",
+    "tooltip": "Clicca per chattare con l'IA",
+    "clearConversation": "Reimposta conversazione",
+    "configWarning": {
+      "title": "Configurazione richiesta",
+      "message": "Aggiungi la tua chiave API Gemini nel file .env per abilitare l'IA."
+    },
+    "errors": {
+      "general": "Spiacente, si è verificato un errore. Riprova.",
+      "apiKey": "Errore di autenticazione API. Controlla la tua chiave API Gemini.",
+      "quota": "Quota API superata. Riprova più tardi.",
+      "rateLimit": "Troppe richieste. Attendi qualche momento prima di riprovare.",
+      "modelOverloaded": "Il modello IA è attualmente sovraccarico. Riprova tra qualche momento."
+    },
+    "languageSelector": {
+      "label": "Lingua",
+      "tooltip": "Seleziona lingua"
+    },
+    "promotion": {
+      "message": "🎉 Ottime notizie! Approfitta del 30% di sconto su Live Intelligence adesso! Questa offerta eccezionale è disponibile solo per un periodo limitato. Vuoi saperne di più su questa rivoluzionaria soluzione di IA generativa?",
+      "acknowledgeButton": "Capito!",
+      "acknowledged": "Capito!"
+    },
+    "help": {
+      "title": "Aiuto / FAQ",
+      "problemResolution": "Risolvi un Problema",
+      "faqSearch": "Cerca nelle FAQ",
+      "problemResolutionPrompt": "Ho un problema tecnico o commerciale e vorrei che mi aiutassi a risolverlo. Puoi guidarmi passo dopo passo?",
+      "faqSearchPrompt": "Sto cercando informazioni nelle vostre FAQ. Puoi aiutarmi a trovare risposte alle domande frequenti sui vostri prodotti e servizi?"
+    },
+    "exploreSolutions": "Esplora le nostre soluzioni",
+    "productRecommendationPrompt": "Vorrei saperne di più su {{productTitle}}. Puoi presentarmi questa soluzione in dettaglio?"
+  },
+  "liveIntelligenceSuggestions": {
+    "general": {
+      "features": "Quali sono le principali funzionalità di Live Intelligence?",
+      "productivity": "Come può Live Intelligence migliorare la nostra produttività?",
+      "advantages": "Quali sono i vantaggi di Live Intelligence rispetto ad altre soluzioni di IA?"
+    },
+    "ceo": {
+      "transformation": "Come può Live Intelligence contribuire alla nostra trasformazione digitale?",
+      "roi": "Qual è il ROI tipico di Live Intelligence?",
+      "competitive": "Come può Live Intelligence darci un vantaggio competitivo?"
+    },
+    "cto": {
+      "integration": "Come si integra Live Intelligence con i nostri sistemi esistenti?",
+      "specs": "Quali sono le specifiche tecniche di Live Intelligence?",
+      "security": "Come gestire la sicurezza dei dati con Live Intelligence?"
+    },
+    "coo": {
+      "processes": "Come può Live Intelligence ottimizzare i nostri processi operativi?",
+      "kpi": "Quali indicatori di performance possono essere migliorati con Live Intelligence?",
+      "deployment": "Come implementare Live Intelligence su larga scala nella nostra organizzazione?"
+    },
+    "cfo": {
+      "pricing": "Qual è il modello di prezzo di Live Intelligence?",
+      "costs": "Come può Live Intelligence ridurre i nostri costi operativi?",
+      "savings": "Quali risparmi possiamo aspettarci con Live Intelligence?"
+    },
+    "ciso": {
+      "data_security": "Come garantisce Live Intelligence la sicurezza dei dati?",
+      "gdpr": "Live Intelligence è conforme al GDPR?",
+      "protection": "Quali misure di protezione sono in atto per i dati sensibili?"
+    },
+    "data-leader": {
+      "volume": "Come gestisce Live Intelligence grandi volumi di dati?",
+      "analytics": "Quali sono le capacità analitiche di Live Intelligence?",
+      "integration": "Come integrare le nostre fonti di dati esistenti con Live Intelligence?"
+    },
+    "ai-manager": {
+      "models": "Quali modelli LLM sono supportati da Live Intelligence?",
+      "customization": "Come personalizzare i modelli di IA in Live Intelligence?",
+      "advances": "Quali sono le ultime innovazioni integrate in Live Intelligence?"
+    },
+    "telecom-manager": {
+      "network": "Quali sono i requisiti di rete per Live Intelligence?",
+      "infrastructure": "Come funziona Live Intelligence con la nostra infrastruttura di comunicazione?",
+      "deployment": "Live Intelligence richiede configurazioni speciali per l'implementazione?"
+    }
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "it": "Italiano",
+    "de": "Deutsch",
+    "el": "Ελληνικά",
+    "hi": "हिन्दी",
+    "ar": "العربية"
+  },
+  "salesConsole": {
+    "title": "Console Vendite e Servizio Clienti",
+    "description": "Accedi ai dashboard per agenti di vendita e consulenti del servizio clienti.",
+    "openButton": "Apri Console"
+  },
+  "console": {
+    "title": "Console Vendite e Servizio Clienti",
+    "subtitle": "Dashboard per gestione vendite e supporto clienti",
+    "refresh": "Aggiorna",
+    "tabs": {
+      "customerService": "Dashboard Servizio Clienti",
+      "sales": "Dashboard Agente Vendite"
+    },
+    "errors": {
+      "loadingChatStats": "Errore nel caricamento delle statistiche chat",
+      "loadingLeads": "Errore nel caricamento dei profili lead",
+      "loadingStats": "Errore nel caricamento delle statistiche",
+      "markingContacted": "Errore nell'aggiornamento dello stato di contatto"
+    },
+    "customerService": {
+      "totalUsers": "Utenti Totali",
+      "totalLeads": "Lead Totali",
+      "hotLeads": "Lead Caldi",
+      "conversionRate": "Tasso di Contatto",
+      "chatStats": "Statistiche Conversazioni IA",
+      "overview": "Panoramica",
+      "totalMessages": "Messaggi totali",
+      "uniqueUsers": "Utenti unici",
+      "avgMessagesPerUser": "Media messaggi/utente",
+      "activity": "Attività recente",
+      "last7Days": "Ultimi 7 giorni",
+      "last30Days": "Ultimi 30 giorni",
+      "byLanguage": "Per lingua",
+      "noData": "Nessun dato disponibile",
+      "quickActions": "Azioni Rapide",
+      "viewChatHistory": "Visualizza Cronologia Chat"
+    },
+    "sales": {
+      "calculationMethod": "Metodo di Calcolo del Punteggio Lead",
+      "leadScoreExplanation": "Il punteggio lead (0-100) è calcolato in base ai seguenti criteri",
+      "criteria1": "Interazione con IA: +20 punti per conversazione",
+      "criteria2": "Visite pagine prodotto: +15 punti per pagina",
+      "criteria3": "Aggiunte al carrello: +25 punti per prodotto",
+      "criteria4": "Informazioni di contatto fornite: +30 punti",
+      "criteria5": "Dimensione azienda (>100 dipendenti): +10 punti",
+      "scoreInterpretation": "Interpretazione",
+      "hotLead": "80-100: Lead molto caldo (priorità massima)",
+      "warmLead": "60-79: Lead caldo (priorità alta)",
+      "lukewarmLead": "40-59: Lead tiepido (priorità media)",
+      "coldLead": "0-39: Lead freddo (priorità bassa)",
+      "leadsTitle": "Profili Lead",
+      "score": "Punteggio",
+      "company": "Azienda",
+      "contact": "Contatto",
+      "status": "Stato",
+      "lastContact": "Ultimo Contatto",
+      "actions": "Azioni",
+      "unknownCompany": "Azienda sconosciuta",
+      "preferredMethod": "Preferito",
+      "salesReady": "Pronto vendita",
+      "by": "da",
+      "neverContacted": "Mai contattato",
+      "markContacted": "Segna contattato",
+      "alreadyProcessed": "Già elaborato",
+      "noLeads": "Nessun lead disponibile",
+      "enterAgentName": "Inserisci il tuo nome agente:",
+      "contactedSuccess": "Lead segnato come contattato con successo",
+      "contactStatus": {
+        "pending": "In attesa",
+        "contacted": "Contattato",
+        "qualified": "Qualificato",
+        "closed": "Chiuso",
+        "not_interested": "Non interessato"
+      }
+    }
+  },
+  "product": {
+    "flexibleSDBranch": {
+      "title": "Flexible SD-Branch",
+      "description": "Rete aziendale gestita nel cloud con costi ridotti"
+    },
+    "workplaceTogetherWebex": {
+      "title": "Workplace Together",
+      "description": "Strumenti di telefonia e collaborazione Cisco gestiti da Orange"
+    },
+    "internetPlatinum": {
+      "title": "Internet Platinum",
+      "description": "Accesso Internet dedicato con 100% di larghezza di banda garantita"
+    },
+    "cloudInfrastructures": {
+      "title": "Cloud Infrastructures",
+      "description": "Ottieni agilità, resilienza e prestazioni con il cloud"
+    },
+    "securityAnticipate": {
+      "title": "Security Anticipate",
+      "description": "Cybersicurezza proattiva per anticipare minacce digitali"
+    },
+    "securityDetectRespond": {
+      "title": "Security Detect & Respond",
+      "description": "Rilevamento e risposta alle minacce in tempo reale"
+    },
+    "professionalServices": {
+      "title": "Servizi Professionali",
+      "description": "Supporto esperto per la tua trasformazione digitale"
+    },
+    "liveIntelligence": {
+      "title": "Live Intelligence",
+      "description": "Ottimizzazione dell'efficienza operativa con l'IA generativa"
+    },
+    "personaSummary": {
+      "unavailable": "Riepilogo personalizzato non disponibile."
+    },
+    "personaSummary": {
+      "title": "Riepilogo per {{name}}",
+      "unavailable": "Riepilogo personalizzato non disponibile."
+    },
+    "evolutionPlatform": {
+      "title": "Evolution Platform",
+      "description": "Piattaforma di servizi di connettività, cybersicurezza e cloud"
+    }
+  },
+  "keywords": {
+    "transformation-digitale": "Trasformazione Digitale",
+    "competitivite": "Competitività",
+    "innovation": "Innovazione",
+    "conseil-strategique": "Consulenza Strategica",
+    "architecture-cloud": "Architettura Cloud",
+    "scalabilite": "Scalabilità",
+    "api-integration": "API & Integrazione",
+    "migration-systemes": "Migrazione di Sistemi",
+    "efficacite-operationnelle": "Efficienza Operativa",
+    "automatisation": "Automazione",
+    "collaboration": "Collaborazione",
+    "gestion-projet": "Gestione Progetti",
+    "reduction-couts": "Riduzione dei Costi",
+    "roi": "ROI",
+    "finops": "FinOps",
+    "optimisation-budget": "Ottimizzazione Budget",
+    "cybersecurite": "Cybersicurezza",
+    "conformite-rgpd": "Conformità GDPR",
+    "detection-menaces": "Rilevamento Minacce",
+    "intelligence-artificielle": "Intelligenza Artificiale",
+    "analytics": "Analytics",
+    "data-platform": "Piattaforma Dati",
+    "ia-generative": "IA Generativa",
+    "llm": "LLM",
+    "machine-learning": "Machine Learning",
+    "sd-wan": "SD-WAN",
+    "connectivite": "Connettività",
+    "telephonie-ip": "Telefonia IP",
+    "accompagnement": "Accompagnamento",
+    "formation-equipes": "Formazione Team",
+    "support-technique": "Supporto Tecnico",
+    "maintenance": "Manutenzione"
+  },
+  "personas": {
+    "ceo": {
+      "title": "Visualizza soluzioni per CEO"
+    },
+    "cto": {
+      "title": "Visualizza soluzioni per CTO"
+    },
+    "coo": {
+      "title": "Visualizza soluzioni per COO"
+    },
+    "cfo": {
+      "title": "Visualizza soluzioni per CFO"
+    },
+    "ciso": {
+      "title": "Visualizza soluzioni per CISO"
+    },
+    "data-leader": {
+      "title": "Visualizza soluzioni per Data Leader"
+    },
+    "ai-manager": {
+      "title": "Visualizza soluzioni per AI Manager"
+    },
+    "telecom-manager": {
+      "title": "Visualizza soluzioni per Telecom Manager"
+    }
+  },
+  "keywordSelector": {
+    "selectedKeywords": "Parole chiave selezionate",
+    "sortedAlphabetically": "(ordinate alfabeticamente)",
+    "noKeywordsSelected": "Nessuna parola chiave selezionata",
+    "suggestionsTitle": "Suggerimenti per affinare la tua ricerca",
+    "addKeywordTooltip": "Aggiungi {{keyword}} per affinare la ricerca",
+    "suggestionsHelp": "Queste parole chiave sono correlate alle offerte trovate e possono aiutarti a perfezionare la tua ricerca",
+    "noSuggestions": "Nessun suggerimento disponibile al momento",
+    "suggestionsWillAppear": "I suggerimenti appariranno in base ai risultati",
+    "removeKeyword": "Rimuovi {{keyword}}"
+  },
+  "recommendationExplanation": {
+    "title": "Come funzionano le raccomandazioni personalizzate",
+    "helpTooltip": "Clicca per capire come vengono generate le raccomandazioni",
+    "howItWorks": "Come funziona",
+    "description": "Le raccomandazioni personalizzate sono generate analizzando la cronologia delle tue conversazioni con l'agente IA. Il tuo identificatore utente unico ci permette di recuperare e analizzare le tue interazioni specifiche.",
+    "processTitle": "Processo di generazione delle raccomandazioni",
+    "step1": "Raccolta cronologia: Ogni messaggio e risposta viene registrato con il tuo identificatore utente",
+    "step2": "Analisi IA: Un modello IA analizza il contenuto dei tuoi scambi per identificare i tuoi interessi",
+    "step3": "Estrazione insights: L'IA determina i tuoi bisogni, livello tecnico e intenzioni",
+    "step4": "Generazione raccomandazioni: Vengono suggeriti prodotti pertinenti con un punteggio di confidenza",
+    "calculationMethod": "Metodo di calcolo delle raccomandazioni",
+    "calculationDescription": "Le raccomandazioni si basano su diversi criteri di interazione:",
+    "criteria1": "Interazione con IA: +20 punti per conversazione",
+    "criteria2": "Visite pagine prodotto: +15 punti per pagina visualizzata",
+    "criteria3": "Aggiunte al carrello: +25 punti per prodotto aggiunto",
+    "criteria4": "Informazioni di contatto fornite: +30 punti",
+    "criteria5": "Profilo aziendale e livello tecnico rilevato",
+    "currentUserId": "Il tuo identificatore utente attuale",
+    "changeUserId": "Cambia identificatore utente",
+    "changeUserIdDescription": "Puoi impostare un nuovo identificatore per ricominciare da capo con la raccolta dati. Questo cancellerà la tua cronologia di raccomandazioni.",
+    "newUserIdPlaceholder": "Nuovo identificatore (o lascia vuoto per ID casuale)",
+    "generateRandom": "Genera ID casuale",
+    "warning": "Attenzione: Cambiare il tuo identificatore cancellerà tutti i tuoi dati di raccomandazione esistenti.",
+    "changeButton": "Cambia identificatore",
+    "changing": "Cambiamento in corso...",
+    "changeSuccess": "Identificatore aggiornato con successo",
+    "changeSuccessMessage": "Il tuo nuovo identificatore è stato salvato. Le raccomandazioni si rigenereranno."
+  },
+  "twoColumnInterface": {
+    "backToKeywords": "Torna alle parole chiave",
+    "customSearch": "Ricerca personalizzata",
+    "noKeywordsSelected": "Nessuna parola chiave selezionata",
+    "selectKeywordsToSeeResults": "Seleziona parole chiave per vedere i risultati"
+  }
+}
